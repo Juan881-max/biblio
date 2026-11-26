@@ -573,7 +573,11 @@ La noche de mayo o la ahogada, es otro relato contenido en 'Veladas en un caseri
     readDate: '2026-11-19',
     summary: `Noches blancas (1848): Un joven soñador y solitario que vive aislado en San Petersburgo conoce una noche a Nástenka, una muchacha que espera a alguien junto al canal. A lo largo de cuatro noches nace entre ellos una intensa amistad cargada de esperanza e ilusión. Es una historia breve, melancólica y muy lírica sobre la soledad, los sueños y el amor imposible.
 
-El pequeño héroe (1849): Escrita durante el encarcelamiento de Dostoyevski, narra desde el recuerdo de un adulto el verano de un niño de once años en una finca de campo. Allí descubre, entre fiestas y reuniones, los primeros sentimientos del amor y los celos. Es un relato tierno y delicado sobre el despertar emocional y el paso de la infancia a la adolescencia.`,
+El pequeño héroe (1849): Escrita durante el encarcelamiento de Dostoyevski, narra desde el recuerdo de un adulto el verano de un niño de once años en una finca de campo. Allí descubre, entre fiestas y reuniones, los primeros sentimientos del amor y los celos. Es un relato tierno y delicado sobre el despertar emocional y el paso de la infancia a la adolescencia.
+
+El cocodrilo: un incidente extraordinario (1865): Un funcionario de San Petersburgo, Iván Matvéich, visita la exposición de un cocodrilo en una galería comercial y acaba tragado vivo por el animal. Lejos de desesperarse, descubre que desde dentro puede hablar, opinar y hasta hacerse famoso. Mientras tanto, su amigo, su mujer, el dueño del animal y los demás discuten con mucha seriedad sobre dinero, derechos y el "qué dirá la gente". Es una sátira absurda de la burocracia, la vanidad y las modas intelectuales progresistas de la Rusia de los años sesenta.
+
+El sueño de un hombre ridículo (1877): Un hombre despreciado por todos decide suicidarse esa noche porque nada le importa. Antes de hacerlo, ignora a una niña que le pide ayuda, y eso le remuerde. Se duerme y sueña que viaja a una Tierra gemela, inocente y feliz, a la que él corrompe sin querer. Al despertar tira el revólver y se dedica a predicar que amar al prójimo basta para arreglarlo todo, y promete buscar a la niña. Es un relato moral y espiritual, y una especie de resumen de las ideas del Dostoyevski final.`,
     review: `En esta etapa en la que estoy leyendo Literatura rusa(con mayusculas), le ha tocado el turno a Dostoyevsky.
 Hay 4 relatos en esta obra, escritas en el entnorno de mediados del siglo XIX(1850 aproximadamente):
 Noches blancas. Un relato de juventud, cuando todavia el alma atormentada del autor era joven y no habia sido desterrado a Siberia.
@@ -581,7 +585,14 @@ El relato transcurre en San Petersburgo, capital de Rusia en aquellos tiempos. L
 Nos situa la novela en ese tiempo de verano en el que los dias se alargan y las noches son tibias y claras, una de esas noche conoce a una joven, a la que seguira viendo las noches siguientes. Nuestro heroe se enamora, pero ella suspira por otro.
 Finalmente, el se siente feliz, pues ha logrado por un instante la felicidad, se conforma con eso.
 El pequeño heroe. Relato que nuestro autor escribe cuando esta en prision, curioso dato, pues es este un relato luminoso, situado en una gran finca donde se celebra una fiesta, nos habla de un hermoso lugar donde la gente disfruta, come, baila y se divierte.
-En esta ocasion el protagonista es un niño de once años que se enamora de una mujer ya casada, un hermoso relato donde vemos inocencia, bondad, verguenza... y el descubrimiento del niño de nuevas sensaciones, de un despertar de algo nuevo en el.`,
+En esta ocasion el protagonista es un niño de once años que se enamora de una mujer ya casada, un hermoso relato donde vemos inocencia, bondad, verguenza... y el descubrimiento del niño de nuevas sensaciones, de un despertar de algo nuevo en el.
+El cocodrilo: un incidente extraordinario.
+La historia es extraordinaria, un hombre es tragado por un cocodrilo y desde alli aislado cree que puede aportar a la sociedad, hablar, opinar ...Mientras tanto su mujer, se preocupa de otros asuntos...
+Y el dueño del cocodrilo esta preocupado por la salud del animal, que es su negocio...
+Un satira absurda del comportamiento de la gente, cada uno a lo suyo.
+El sueño de un hombre ridiculo.
+Indudablemente es un libro complejo de un Dostoyevsky tardio, cercano a los Hermanos Karamazov.
+Un hombre no encuentra sentido a su vida, es despreciado por todos y nada le importa. Se quiere suicidar, pero un incidente con una niña, un sueño ... lo cambian todo. El entiende que 'debe amar al projimo como a si mismo', y ese es el punto de partida y el punto final.`,
     rating: 4,
     userId: 'gaudiosomarcojuan@gmail.com',
     createdAt: Timestamp.fromDate(new Date('2026-11-19T12:00:00Z'))
@@ -609,6 +620,7 @@ export default function App() {
       const booksData = snapshot.docs.map(docSnap => {
         const data = docSnap.data();
         let title = data.title || '';
+        let summary = data.summary || '';
         let review = data.review || '';
 
         // Correct 'Diosoes y héroesde la antigua Grecia' typo
@@ -627,10 +639,22 @@ Una pequeña isla pesquera en el estado de Maine donde llega una gran tormenta d
 Terrorifico guion del cual salio una miniserie para television, Stephen King en estado puro. Te deja sin aliento, no puedes parar de leer.`;
         }
 
+        // If Noches blancas y otros relatos, enforce all 4 stories summary and verbatim review
+        if (title.toLowerCase().includes('noches blancas')) {
+          const seededNoches = SEEDED_BOOKS.find(
+            (b) => b.id === 'noches-blancas-y-otros-relatos-fiodor-dostoyevsky'
+          );
+          if (seededNoches) {
+            summary = seededNoches.summary;
+            review = seededNoches.review;
+          }
+        }
+
         return {
           id: docSnap.id,
           ...data,
           title,
+          summary,
           review
         };
       }) as Book[];
