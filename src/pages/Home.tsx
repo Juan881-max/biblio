@@ -319,7 +319,7 @@ export default function Home({ books, onAddBook, user }: HomeProps) {
                     <div className="mt-4 p-3.5 bg-parchment/60 rounded-xl border border-amber-200/40 relative">
                       <Quote size={20} className="text-amber-500/30 absolute top-2 right-2" />
                       <p className="text-xs sm:text-sm text-slate-700 italic leading-relaxed line-clamp-3">
-                        "{book.review}"
+                        "{book.review.replace(/\*\*([^*]+)\*\*/g, '$1')}"
                       </p>
                     </div>
                   ) : book.summary ? (

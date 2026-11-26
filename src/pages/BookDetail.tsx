@@ -10,6 +10,156 @@ interface BookDetailProps {
   onUpdateBook?: (id: string, updates: Partial<Omit<Book, 'id' | 'createdAt' | 'userId'>>) => void;
 }
 
+function stripAccents1to1(str: string): string {
+  const map: Record<string, string> = {
+    á: 'a', à: 'a', ä: 'a', â: 'a', Á: 'a', À: 'a', Ä: 'a', Â: 'a',
+    é: 'e', è: 'e', ë: 'e', ê: 'e', É: 'e', È: 'e', Ë: 'e', Ê: 'e',
+    í: 'i', ì: 'i', ï: 'i', î: 'i', Í: 'i', Ì: 'i', Ï: 'i', Î: 'i',
+    ó: 'o', ò: 'o', ö: 'o', ô: 'o', Ó: 'o', Ò: 'o', Ö: 'o', Ô: 'o',
+    ú: 'u', ù: 'u', ü: 'u', û: 'u', Ú: 'u', Ù: 'u', Ü: 'u', Û: 'u',
+    ñ: 'n', Ñ: 'n',
+  };
+  return str
+    .replace(/[áàäâÁÀÄÂéèëêÉÈËÊíìïîÍÌÏÎóòöôÓÒÖÔúùüûÚÙÜÛñÑ]/g, (ch) => map[ch] || ch)
+    .toLowerCase();
+}
+
+function extractStoryTitles(book: Book): string[] {
+  const titles = new Set<string>();
+
+  // 1. From summary: "Título (YYYY):" patterns
+  if (book.summary) {
+    const summaryLines = book.summary.split('\n');
+    for (let i = 0; i < summaryLines.length; i++) {
+      const trimmed = summaryLines[i].trim();
+      const yearMatch = trimmed.match(/^([^\n(]{2,80}?)\s*\(\d{4}\):/);
+      if (yearMatch) {
+        titles.add(yearMatch[1].trim());
+        continue;
+      }
+      // Standalone short heading line followed by a paragraph (e.g. Taras Bulba, Nochebuena)
+      if (
+        trimmed.length >= 3 &&
+        trimmed.length <= 65 &&
+        !/[.,;!?:\-]$/.test(trimmed)
+      ) {
+        let nextNonEmpty = '';
+        for (let j = i + 1; j < summaryLines.length; j++) {
+          if (summaryLines[j].trim()) {
+            nextNonEmpty = summaryLines[j].trim();
+            break;
+          }
+        }
+        if (nextNonEmpty.length > 80) {
+          titles.add(trimmed);
+        }
+      }
+    }
+  }
+
+  // 2. From review: bullet list after "...relatos:" / "...historias:" or standalone short "Título:" headings
+  if (book.review) {
+    const reviewLines = book.review.split('\n');
+    const shortColonHeadings: string[] = [];
+    let inStoryList = false;
+
+    for (const line of reviewLines) {
+      const trimmed = line.trim();
+      if (/:\s*$/.test(trimmed) && /(relato|historia|cuento)/i.test(trimmed)) {
+        inStoryList = true;
+        continue;
+      }
+      if (inStoryList) {
+        const bullet = trimmed.match(/^[-•*]\s+(.+)$/);
+        if (bullet) {
+          titles.add(bullet[1].replace(/[.:]+$/, '').trim());
+          continue;
+        } else if (trimmed !== '') {
+          inStoryList = false;
+        }
+      }
+
+      if (
+        trimmed.length >= 3 &&
+        trimmed.length <= 50 &&
+        trimmed.endsWith(':') &&
+        !/[.,¿?¡!]/.test(trimmed.slice(0, -1))
+      ) {
+        shortColonHeadings.push(trimmed.slice(0, -1).trim());
+      }
+    }
+
+    if (shortColonHeadings.length >= 2) {
+      for (const h of shortColonHeadings) titles.add(h);
+    }
+  }
+
+  // Only treat as multi-story headings if there are at least 2 distinct titles
+  if (titles.size < 2) return [];
+
+  return Array.from(titles).sort((a, b) => b.length - a.length);
+}
+
+function renderInlineBold(text: string): React.ReactNode {
+  const parts = text.split(/(\*\*[^*]+\*\*)/g);
+  return parts.map((part, i) => {
+    if (part.startsWith('**') && part.endsWith('**') && part.length > 4) {
+      return (
+        <strong key={i} className="font-bold not-italic text-library-dark">
+          {part.slice(2, -2)}
+        </strong>
+      );
+    }
+    return part;
+  });
+}
+
+function renderFormattedReview(review: string, book: Book): React.ReactNode {
+  const storyTitlesNorm = extractStoryTitles(book).map(stripAccents1to1);
+  const lines = review.split('\n');
+
+  return lines.map((line, idx) => {
+    if (line.trim() === '') {
+      return <div key={idx} className="h-3" aria-hidden="true" />;
+    }
+
+    const bulletMatch = line.match(/^(\s*[-•*]\s+)/);
+    const prefix = bulletMatch ? bulletMatch[1] : '';
+    const rest = line.slice(prefix.length);
+    const restNorm = stripAccents1to1(rest);
+
+    let boldLen = 0;
+    for (const titleNorm of storyTitlesNorm) {
+      if (restNorm.startsWith(titleNorm)) {
+        const nextChar = rest[titleNorm.length];
+        if (nextChar === undefined || /[\s.,:;!?)]/.test(nextChar)) {
+          boldLen = nextChar === '.' || nextChar === ':' ? titleNorm.length + 1 : titleNorm.length;
+          break;
+        }
+      }
+    }
+
+    const isStorySectionStart = boldLen > 0 && prefix === '';
+    const needsTopSpacing = isStorySectionStart && idx > 0 && lines[idx - 1].trim() !== '';
+
+    return (
+      <p key={idx} className={cn(needsTopSpacing && 'pt-3')}>
+        {prefix}
+        {boldLen > 0 ? (
+          <>
+            <strong className="font-bold not-italic text-library-dark">
+              {rest.slice(0, boldLen)}
+            </strong>
+            {renderInlineBold(rest.slice(boldLen))}
+          </>
+        ) : (
+          renderInlineBold(rest)
+        )}
+      </p>
+    );
+  });
+}
+
 export default function BookDetail({ books, onUpdateBook }: BookDetailProps) {
   const { id } = useParams();
   const navigate = useNavigate();
@@ -159,9 +309,9 @@ export default function BookDetail({ books, onUpdateBook }: BookDetailProps) {
                 <h2 className="text-xs uppercase tracking-[0.2em] font-bold text-library-blue border-b border-library-blue/20 pb-2">
                   Mi Reseña Personal
                 </h2>
-                <div className="bg-white p-8 md:p-10 rounded-3xl shadow-sm border border-slate-100 italic text-lg md:text-xl text-slate-800 leading-relaxed whitespace-pre-line space-y-4">
+                <div className="bg-white p-8 md:p-10 rounded-3xl shadow-sm border border-slate-100 italic text-lg md:text-xl text-slate-800 leading-relaxed space-y-1.5">
                   {book.review?.trim() ? (
-                    book.review
+                    renderFormattedReview(book.review, book)
                   ) : (
                     <span className="text-slate-400 text-base not-italic">
                       Aún no se ha añadido una reseña personal para este libro.
