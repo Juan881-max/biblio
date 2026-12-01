@@ -596,6 +596,39 @@ Un hombre no encuentra sentido a su vida, es despreciado por todos y nada le imp
     rating: 4,
     userId: 'gaudiosomarcojuan@gmail.com',
     createdAt: Timestamp.fromDate(new Date('2026-11-19T12:00:00Z'))
+  },
+  {
+    id: 'los-borgia-mario-puzo',
+    title: 'Los Borgia',
+    author: 'Mario Puzo',
+    coverUrl: '/covers/los-borgia.png',
+    readDate: '2026-11-25',
+    summary: 'La historia de la familia Borgia, de origen valenciano, y de su ascenso al poder en la Roma de finales del siglo XV. Su protagonista es Rodrigo Borgia, el papa Alejandro VI (1492-1503): inteligente, ambicioso y manipulador, lo vemos usar la Iglesia y a sus hijos para construir una dinastía. Es la saga familiar de un patriarca, al estilo de El Padrino.',
+    review: `La historia se centra en la familia Borgia, y como principal protagonista es Rodrigo Borgia que se convierte en el papa Alejandro VI.
+Que decir? Hasta ahora lo que vemos es una familia rica muy rica, y a la cabeza el Padre(inteligente, ambicioso, manipulador ...) los hijos no se quedan atras en cuanto a relaciones intimas entre hermanos, vicio, poder.
+Todo esto en la Roma de finales del siglo XV, epoca convulsa donde, no exixte la Italia como la conocemos ahora, sino ciudades o estados independientes, Venecia, Milán, Florencia, Napoles ... cada una con sus familias pudientes, sus reyes, que no se detienen ante nada para conseguir y mantener el poder, alianzas matrimoniales, engaños, guerra, lo que sea necesario.
+Tambien por otro lado vemos a una Iglesia corrompida, donde con dinero todo se puede conseguir, donde hasta el mismo papa de Roma tiene hijos y relaciones intimas con diferentes mujeres. Una Iglesia con ejercito propio, con unas riquezas inmensas y con un poder sin limites.
+Tambien aparecen el rey de Francia y los Ceyes Catolicos(Rodrigo Borgia) desciende de España. Fue este papa Alejandro VI quien les dio ese titulo, cosa curiosa.
+El poder del papa se manifiesta por ejemplo en la la bula papal firmada en 1493 donde dictaba como se repartiria el Nuevo Mundo entre España y Portugal, favoreciendo a la primera por intereses propios.
+Tambien a nivel internacional, el papa debe de cuidar sus alianzas.
+
+Libro terminado. 
+Libro de intrigas dentro de una familia que desciende de España, de Valencia concretamente. Rodrigo Borgia es el segundo Papa de origen español, el primero fue Calixto III(tio de Rodrigo) que fue Papa de Roma unos 50 años antes.
+
+Cesar Borgia junto a su hermana Lucrecia son dos de los protagonistas principales. El primero fue primero Cardenal, un joven Cardenal al que no le gustaba ejercer en el seno de la Iglesia, a la muerte de su hermano Juan, el paso a ser comandante en jefe del Ejercito Pontificio y logro conquistar La Romaña un conjunto de ciudades al norte de Roma, intentando de alguna forma reunificar toda Italia, algo que no se conseguiria hasta finales del siglo XIX.
+Lucrecia por su parte, como mujer poco podia hacer en aquellos tiempos y unicamente mediante lazos matrimoniales logro alianzas que sirvieron para consolidar el poder papal. Al parecer no fue una mujer muy afortunada.
+Cesar Borgia, tras la muerte de su padre y cabeza de la Iglesia, fue apresado y llevado a España, logro escapar y murio luchando.
+
+Cabe destacar el periodo historico donde se desarrolla la novela(que recordemos es una novela de ficcion aunque esta basada en hechos reales).
+Interesante que Maquiavelo conociera y en cierta forma tomase ideas de Cesar Borgia para su gran libro 'El principe'.
+Leonardo Da Vinci ayudo a Cesar en algunas de sus batallas, con grandes ideas.
+Los Medicis en la bella Florencia,eran y seguirian siendo mecenas para grandes artistas como Miguel Angel.
+Gonzalo Fernandez de Cordoba 'el Gran Capitan' y Cesar Borgia tuvieron una relacion intensa, primero como aliados en Ostia y luego, a la muerte del Papa Alejandro VII, como rivales, pues le apreso y lo envio a España prisionero.
+
+Una novela al fin muy interesante, en un periodo de la historia realmente maravilloso.`,
+    rating: 4,
+    userId: 'gaudiosomarcojuan@gmail.com',
+    createdAt: Timestamp.fromDate(new Date('2026-11-25T12:00:00Z'))
   }
 ];
 

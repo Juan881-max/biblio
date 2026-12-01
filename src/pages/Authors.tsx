@@ -22,6 +22,18 @@ interface AuthorsProps {
 }
 
 const CUSTOM_AUTHORS: Record<string, Partial<AuthorInfo>> = {
+  'Mario Puzo': {
+    bio: 'Mario Gianluigi Puzo (Nueva York, 1920 - Bay Shore, 1999) fue un célebre novelista y guionista estadounidense de ascendencia italiana, mundialmente conocido como el gran cronista literario de las dinastías familiares, el poder y la intriga.\n\n📚 Biografía y obra\n\n- Hijo de inmigrantes italianos en el barrio neoyorquino de Hell\'s Kitchen, sirvió en las Fuerzas Aéreas durante la Segunda Guerra Mundial antes de formarse en literatura creativa en The New School y la Universidad de Columbia.\n- En 1969 alcanzó un éxito arrollador e imperecedero con El Padrino (The Godfather), obra maestra sobre la familia Corleone por cuyo guion cinematográfico —coescrito con Francis Ford Coppola— obtuvo dos premios Óscar.\n- En sus últimos años volcó su fascinación por los clanes de poder hacia el Renacimiento italiano con Los Borgia (The Family, publicada póstumamente en 2001 con la colaboración de Carol Gino), donde retrata a Rodrigo Borgia (Alejandro VI), César y Lucrecia como «la primera gran familia del crimen».\n- Autor también de novelas como El siciliano, El último don y Omertà.\n\n👉 En resumen: Maestro indiscutible de las sagas de poder y lealtad familiar, capaz de trasladar la épica dramática de El Padrino tanto al Nueva York del siglo XX como a la Roma renacentista.',
+    top_works: [
+      'Los Borgia',
+      'El Padrino',
+      'El siciliano',
+      'El último don',
+      'Omertà'
+    ],
+    birth_date: '1920',
+    death_date: '1999'
+  },
   'Fiódor Dostoyevsky': {
     bio: 'Fiódor Mijáilovich Dostoyevski (Moscú, 1821 - San Petersburgo, 1881) es uno de los más grandes escritores de la literatura universal y un pilar fundamental de la narrativa psicológica y filosófica rusa del siglo XIX.\n\n📚 Biografía y obra\n\n- Ingeniero militar de formación en San Petersburgo, abandonó pronto la carrera para consagrarse a las letras, logrando un temprano reconocimiento con Pobres gentes (1846) y la lírica novela breve Noches blancas (1848).\n- En 1849 fue arrestado por su pertenencia al círculo intelectual de Petrashevski; durante su reclusión en la fortaleza de San Pedro y San Pablo escribió el luminoso relato El pequeño héroe, antes de sufrir un simulacro de fusilamiento y cuatro años de trabajos forzados en Siberia.\n- Tras regresar del destierro combinó la sátira mordaz de relatos como El cocodrilo: un incidente extraordinario (1865) con una penetración inigualable en las profundidades del alma humana, la culpa, la fe y la redención en obras maestras como Memorias del subsuelo, Crimen y castigo (1866), El idiota, Los demonios, el relato espiritual El sueño de un hombre ridículo (1877) y Los hermanos Karamázov (1880).\n\n👉 En resumen: Un explorador genial de la conciencia humana que supo combinar la ternura melancólica de su juventud petersburguesa con la sátira social y los grandes dilemas morales de la literatura rusa.',
     top_works: [
