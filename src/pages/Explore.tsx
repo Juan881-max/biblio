@@ -17,6 +17,36 @@ function getRecommendations(lastBook: Book): Recommendation[] {
   const titleLower = lastBook.title.toLowerCase();
   const authorLower = lastBook.author.toLowerCase();
 
+  // Mario Puzo / Los Borgia / Renaissance Rome, Papal Intrigue & Machiavelli
+  if (
+    authorLower.includes('puzo') ||
+    titleLower.includes('borgia')
+  ) {
+    return [
+      {
+        title: 'Sangre y belleza',
+        author: 'Sarah Dunant',
+        reason: 'Novela histórica fascinante centrada en Rodrigo, César y Lucrecia Borgia desde dentro del Vaticano renacentista, destacando el lado humano, político y familiar de la dinastía.',
+        coverUrl: 'https://covers.openlibrary.org/b/id/12944653-L.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'Los Borgia y sus enemigos',
+        author: 'Christopher Hibbert',
+        reason: 'Un apasionante ensayo histórico riguroso sobre el papado de Alejandro VI, las campañas de César Borgia en la Romaña, el papel de Lucrecia y las rivalidades con los Médici, Francia y España.',
+        coverUrl: 'https://covers.openlibrary.org/b/id/8624636-L.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'El príncipe',
+        author: 'Nicolás Maquiavelo',
+        reason: 'La obra cumbre de la filosofía política del Renacimiento, inspirada directamente en las tácticas, el liderazgo implacable y el ascenso y caída de César Borgia que conociste en la novela.',
+        coverUrl: 'https://covers.openlibrary.org/b/id/14083564-L.jpg',
+        coverQuery: '',
+      },
+    ];
+  }
+
   // Fiódor Dostoyevsky / Noches blancas / 19th-Century Russian Literature
   if (
     authorLower.includes('dostoyevsk') ||
