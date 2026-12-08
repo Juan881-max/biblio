@@ -22,6 +22,14 @@ interface AuthorsProps {
 }
 
 const CUSTOM_AUTHORS: Record<string, Partial<AuthorInfo>> = {
+  'James Clear': {
+    bio: 'James Clear (Hamilton, Ohio, 1986) es un escritor, conferenciante y especialista estadounidense en formación de hábitos, toma de decisiones y mejora continua, mundialmente célebre como autor de Hábitos atómicos.\n\n📚 Biografía y obra\n\n- Jugador universitario de béisbol en la Universidad de Denison, sufrió una grave lesión facial que lo llevó a desarrollar un riguroso método de recuperación y disciplina diaria basado en pequeñas mejoras constantes.\n- En 2012 comenzó a publicar ensayos sobre psicología del comportamiento y productividad que reunieron millones de lectores en todo el mundo y dieron origen a la Academia de Hábitos (The Habits Academy).\n- En 2018 publicó Hábitos atómicos (Atomic Habits), convertido en uno de los mayores fenómenos editoriales contemporáneos con más de veinte millones de ejemplares vendidos, donde sintetiza las cuatro leyes del cambio de conducta: hacerlo obvio, atractivo, sencillo y satisfactorio.\n\n👉 En resumen: Un divulgador claro y eminentemente práctico que ha revolucionado la comprensión cotidiana de cómo los pequeños sistemas diarios transforman nuestra identidad y nuestros resultados a largo plazo.',
+    top_works: [
+      'Hábitos atómicos (Atomic Habits)',
+      'The Clear Habit Journal'
+    ],
+    birth_date: '1986'
+  },
   'Mario Puzo': {
     bio: 'Mario Gianluigi Puzo (Nueva York, 1920 - Bay Shore, 1999) fue un célebre novelista y guionista estadounidense de ascendencia italiana, mundialmente conocido como el gran cronista literario de las dinastías familiares, el poder y la intriga.\n\n📚 Biografía y obra\n\n- Hijo de inmigrantes italianos en el barrio neoyorquino de Hell\'s Kitchen, sirvió en las Fuerzas Aéreas durante la Segunda Guerra Mundial antes de formarse en literatura creativa en The New School y la Universidad de Columbia.\n- En 1969 alcanzó un éxito arrollador e imperecedero con El Padrino (The Godfather), obra maestra sobre la familia Corleone por cuyo guion cinematográfico —coescrito con Francis Ford Coppola— obtuvo dos premios Óscar.\n- En sus últimos años volcó su fascinación por los clanes de poder hacia el Renacimiento italiano con Los Borgia (The Family, publicada póstumamente en 2001 con la colaboración de Carol Gino), donde retrata a Rodrigo Borgia (Alejandro VI), César y Lucrecia como «la primera gran familia del crimen».\n- Autor también de novelas como El siciliano, El último don y Omertà.\n\n👉 En resumen: Maestro indiscutible de las sagas de poder y lealtad familiar, capaz de trasladar la épica dramática de El Padrino tanto al Nueva York del siglo XX como a la Roma renacentista.',
     top_works: [

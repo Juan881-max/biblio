@@ -629,6 +629,40 @@ Una novela al fin muy interesante, en un periodo de la historia realmente maravi
     rating: 4,
     userId: 'gaudiosomarcojuan@gmail.com',
     createdAt: Timestamp.fromDate(new Date('2026-11-25T12:00:00Z'))
+  },
+  {
+    id: 'habitos-atomicos-james-clear',
+    title: 'Hábitos atómicos',
+    author: 'James Clear',
+    coverUrl: '/covers/habitos-atomicos.png',
+    readDate: '2026-12-08',
+    summary: `Hábitos atómicos, de James Clear, explica que los grandes cambios no nacen de grandes esfuerzos, sino de pequeñas mejoras constantes que se acumulan con el tiempo.
+El verdadero cambio consiste en construir sistemas eficaces y adoptar una identidad coherente con la persona que queremos ser.
+Para crear buenos hábitos propone cuatro leyes: hacerlo obvio, atractivo, sencillo y satisfactorio.
+Para eliminar malos hábitos, hay que invertir esas leyes: hacerlo invisible, poco atractivo, difícil e insatisfactorio.
+También enseña a utilizar herramientas como la regla de los dos minutos, el apilamiento de hábitos y el diseño del entorno.
+La idea central: no te centres únicamente en alcanzar objetivos; construye hábitos y sistemas que te conviertan poco a poco en la persona que quieres ser.`,
+    review: `Un libro fundamental, un libro que hay que leer, un libro que deberia de leer todo el mundo.
+No lo he terminado todavia, aunque ya falta poquito.
+
+Hay que leerlo despacio, y con un lapiz cerca, pues hay que subrayar muy a menudo. Realmente es un libro que puede cambiarte la vida.
+
+En esencia se trata de comprender y poner en pracica algunos consejos fundamentales para desechar malos habitos y fortalecer o crear nuevos habitos que mejoren tu vida.
+
+Se trata de cuatro leyes fundamentales para crear nuevos habitos o desechar los malos:
+- Hacerlo obio o Hacerlo invisible
+- Hacerlo atractivo o Hacerlo poco atractivo
+- Hacerlo sencillo o Hacerlo dificil
+- Hacerlo satisfactorio o Hacerlo insatisfactorio
+
+Todo esto con ejemplos de vida reales, y los consejos de como implantarlo.
+El final de el libro es una serie de paginas que te ayudan a implantar esos nuevos habitos.
+Realmente, llevar a la practica estos consejos mejorara ostensiblemente tu vida.
+
+Solamente una pequeña mejora de vida, ya haria que el libro fuese imprescindible, pero la mejora puede llegar hasta donde tu te atrevas a imaginar.`,
+    rating: 5,
+    userId: 'gaudiosomarcojuan@gmail.com',
+    createdAt: Timestamp.fromDate(new Date('2026-12-08T12:00:00Z'))
   }
 ];
 

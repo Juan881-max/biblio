@@ -17,6 +17,37 @@ function getRecommendations(lastBook: Book): Recommendation[] {
   const titleLower = lastBook.title.toLowerCase();
   const authorLower = lastBook.author.toLowerCase();
 
+  // James Clear / Hábitos atómicos / Habits, Psychology & Personal Philosophy
+  if (
+    authorLower.includes('clear') ||
+    titleLower.includes('hábitos') ||
+    titleLower.includes('habitos')
+  ) {
+    return [
+      {
+        title: 'Cómo hacer que te pasen cosas buenas',
+        author: 'Marian Rojas Estapé',
+        reason: 'Explora cómo influyen nuestros pensamientos, la atención, el estrés y las experiencias pasadas en nuestro bienestar, ayudándote a comprender cómo gestionar tus emociones y circunstancias cotidianas.',
+        coverUrl: 'https://covers.openlibrary.org/b/id/12015208-L.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'El hombre en busca de sentido',
+        author: 'Viktor Frankl',
+        reason: 'Una obra breve e inolvidable que invita a replantearse qué es verdaderamente importante, qué depende de nosotros y cómo encontrar propósito y fortaleza ante cualquier dificultad.',
+        coverUrl: 'https://covers.openlibrary.org/b/id/11203708-L.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'Meditaciones',
+        author: 'Marco Aurelio',
+        reason: 'Reflexiones personales de un emperador romano sobre el carácter, el deber y el control de uno mismo: filosofía práctica de hace casi dos mil años para distinguir entre lo que está en nuestra mano y lo que no.',
+        coverUrl: 'https://covers.openlibrary.org/b/id/10469464-L.jpg',
+        coverQuery: '',
+      },
+    ];
+  }
+
   // Mario Puzo / Los Borgia / Renaissance Rome, Papal Intrigue & Machiavelli
   if (
     authorLower.includes('puzo') ||
