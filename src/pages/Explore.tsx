@@ -430,7 +430,6 @@ function getRecommendations(lastBook: Book): Recommendation[] {
     titleLower.includes('rebelion') ||
     titleLower.includes('granja')
   ) {
-    const isRebelion = titleLower.includes('rebelión') || titleLower.includes('rebelion') || titleLower.includes('granja');
     return [
       {
         title: 'Un mundo feliz',
@@ -446,17 +445,11 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         coverUrl: 'https://covers.openlibrary.org/b/isbn/9788497596084-L.jpg',
         coverQuery: '',
       },
-      isRebelion ? {
+      {
         title: 'Nosotros',
         author: 'Yevgueni Zamiatin',
         reason: `La obra pionera de la literatura distópica del siglo XX que inspiró directamente tanto a Orwell como a Huxley. Retrata con ironía y rigor poético el Gran Estado Unificado y el triunfo del colectivismo sobre el individuo.`,
         coverUrl: 'https://covers.openlibrary.org/b/isbn/9788439726883-L.jpg',
-        coverQuery: '',
-      } : {
-        title: 'Rebelión en la granja',
-        author: 'George Orwell',
-        reason: `La genial fábula política del propio Orwell. Una sátira demoledora sobre cómo las revoluciones nobles terminan traicionadas por la propaganda, el culto al líder y la manipulación sistemática de las masas.`,
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788499890951-L.jpg',
         coverQuery: '',
       },
     ];
@@ -573,10 +566,102 @@ function getRecommendations(lastBook: Book): Recommendation[] {
     ];
   }
 
-  // Historical fiction / Castles / Ancient & Medieval world
+  // Emilio del Río / Calamares a la romana / Classical Culture & Rome
+  if (
+    authorLower.includes('emilio del r') ||
+    titleLower.includes('calamares') ||
+    titleLower.includes('latín') ||
+    titleLower.includes('latin')
+  ) {
+    return [
+      {
+        title: 'Carpe Diem',
+        author: 'Emilio del Río',
+        reason: `Una guía amena y luminosa del propio Emilio del Río para aplicar la sabiduría práctica de los clásicos grecolatinos a los dilemas de la vida cotidiana.`,
+        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788467067163-L.jpg?default=false',
+        coverQuery: '',
+      },
+      {
+        title: 'El infinito en un junco',
+        author: 'Irene Vallejo',
+        reason: `Un viaje apasionante por la historia de los libros en la Antigüedad clásica que comparte con Calamares a la romana el amor por Grecia, Roma y la divulgación viva.`,
+        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788491049951-L.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'SPQR: Una historia de la Antigua Roma',
+        author: 'Mary Beard',
+        reason: `La gran obra de divulgación histórica sobre cómo creció Roma y cómo vivían, pensaban y debatían sus ciudadanos desde la República hasta el Imperio.`,
+        coverUrl: 'https://covers.openlibrary.org/b/id/7418788-L.jpg',
+        coverQuery: '',
+      },
+    ];
+  }
+
+  // Javier Reverte / Dios, el diablo y la aventura / Travel & Adventure Literature
+  if (
+    authorLower.includes('reverte') ||
+    titleLower.includes('dios, el diablo') ||
+    titleLower.includes('diablo y la aventura')
+  ) {
+    return [
+      {
+        title: 'En la Patagonia',
+        author: 'Bruce Chatwin',
+        reason: `Un clásico indiscutible de la literatura de viajes que mezcla exploración geográfica, historia fronteriza y encuentros inolvidables en el confín del mundo.`,
+        coverUrl: 'https://covers.openlibrary.org/b/id/94640-L.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'En las antípodas',
+        author: 'Bill Bryson',
+        reason: `Una crónica viajera llena de ingenio, curiosidad histórica y anécdotas asombrosas recorriendo la inmensidad y los contrastes de Australia.`,
+        coverUrl: 'https://covers.openlibrary.org/b/id/15101408-L.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'El corazón de las tinieblas',
+        author: 'Joseph Conrad',
+        reason: `La travesía literaria por antonomasia hacia lo más profundo del río Congo y de la condición humana, una influencia esencial en los grandes relatos de aventura y viaje.`,
+        coverUrl: 'https://covers.openlibrary.org/b/id/12325082-L.jpg',
+        coverQuery: '',
+      },
+    ];
+  }
+
+  // Luis Zueco / El escalón 33 / Historical Mystery & Adventure
   if (
     authorLower.includes('zueco') ||
     titleLower.includes('escalón') ||
+    titleLower.includes('escalon')
+  ) {
+    return [
+      {
+        title: 'El último Catón',
+        author: 'Matilde Asensi',
+        reason: `Una apasionante aventura de enigmas históricos, pruebas iniciáticas y secretos ocultos entre archivos y monumentos en la misma línea de misterio que El escalón 33.`,
+        coverUrl: 'https://covers.openlibrary.org/b/id/37258-L.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'El nombre de la rosa',
+        author: 'Umberto Eco',
+        reason: `La cumbre del misterio histórico medieval: una investigación apasionante tras los muros de una abadía repleta de enigmas, bibliotecas secretas y erudición.`,
+        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788408163435-L.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'La sombra del viento',
+        author: 'Carlos Ruiz Zafón',
+        reason: `Intriga literaria, secretos familiares y una búsqueda incansable tras la pista de un libro maldito que atrapa al lector desde la primera página.`,
+        coverUrl: 'https://covers.openlibrary.org/b/id/10107644-L.jpg',
+        coverQuery: '',
+      },
+    ];
+  }
+
+  // Historical fiction / Castles / Ancient & Medieval world
+  if (
     titleLower.includes('castillo') ||
     authorLower.includes('vandenberg') ||
     authorLower.includes('graves') ||
@@ -584,9 +669,7 @@ function getRecommendations(lastBook: Book): Recommendation[] {
     titleLower.includes('egipto') ||
     titleLower.includes('roma') ||
     titleLower.includes('grecia') ||
-    titleLower.includes('clásic') ||
-    titleLower.includes('calamares') ||
-    titleLower.includes('latín')
+    titleLower.includes('clásic')
   ) {
     return [
       {
