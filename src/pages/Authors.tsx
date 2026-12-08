@@ -295,6 +295,17 @@ const CUSTOM_AUTHORS: Record<string, Partial<AuthorInfo>> = {
     ],
     birth_date: '1956',
     death_date: '2021',
+  },
+  'Anthony Doerr': {
+    bio: 'Anthony Doerr (Cleveland, Ohio, 1973) es un escritor estadounidense de enorme prestigio internacional, galardonado con el Premio Pulitzer de Ficción en 2015 por su obra maestra "La luz que no puedes ver".\n\n📚 Biografía y obra\n\n- Graduado en Historia en el Bowdoin College de Maine y máster en Escritura Creativa por la Universidad Estatal de Bowling Green, debutó con el libro de relatos El rastreador de conchas (2002), seguido de Sobre Grace (2004), Un año en Roma (2007) y El muro de la memoria (2010).\n- Tras diez años de exhaustiva investigación histórica y documental publicó La luz que no puedes ver (2014), una conmovedora novela sobre Marie-Laure y Werner en la Europa de la Segunda Guerra Mundial, que obtuvo el Premio Pulitzer y superó los nueve millones de lectores en todo el mundo.\n- En 2021 reafirmó su talla literaria con Ciudad en las nubes (Cloud Cuckoo Land), nominada al National Book Award, un homenaje coral al poder de los libros a través de distintas épocas.\n- Su prosa se distingue por una extraordinaria sensibilidad sensorial, precisión histórica y una profunda humanidad frente a la barbarie de la guerra.\n\n👉 En resumen: Uno de los grandes narradores contemporáneos en lengua inglesa, capaz de iluminar con delicadeza y hondura moral la dignidad humana en los momentos más oscuros de la historia.',
+    top_works: [
+      'La luz que no puedes ver',
+      'Ciudad en las nubes',
+      'El rastreador de conchas',
+      'Sobre Grace',
+      'El muro de la memoria'
+    ],
+    birth_date: '1973',
   }
 };
 

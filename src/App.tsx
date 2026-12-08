@@ -685,6 +685,28 @@ En resumen, un buen libro, que se puede reeler, regalar o aconsejar como compra.
     rating: 3,
     userId: 'gaudiosomarcojuan@gmail.com',
     createdAt: Timestamp.fromDate(new Date('2025-10-04T12:00:00Z'))
+  },
+  {
+    id: 'la-luz-que-no-puedes-ver-anthony-doerr',
+    title: 'La luz que no puedes ver',
+    author: 'Anthony Doerr',
+    coverUrl: '/covers/la-luz-que-no-puedes-ver.png',
+    readDate: '2025-12-29',
+    summary: `La luz que no puedes ver es una novela ambientada durante la Segunda Guerra Mundial que sigue las vidas de Marie-Laure, una joven francesa ciega, y Werner, un muchacho alemán con un talento extraordinario para la radio. Sus historias avanzan por caminos muy diferentes hasta converger en la ciudad de Saint-Malo, ocupada por los nazis. La novela explora temas como la guerra, la supervivencia, la empatía y el poder de las pequeñas acciones humanas frente a la barbarie. Con una prosa muy cuidada, Anthony Doerr construye un relato emocionante y profundamente humano.`,
+    review: `El libro trata de una niña ciega en París, que vive con su padre, y de un niño huérfano alemán.
+
+Transcurre la historia, primero en los prolegómenos de la Segunda Guerra Mundial, luego el escenario principal y el grueso de la novela transcurren en la guerra, y termina, muchos años después, con los protagonistas ya mayores.
+
+La novela en sí es una experiencia sensorial a través de la mente, el tacto y el oído de la niña. La terrible pobreza del niño alemán, en aquellos tiempos de entreguerras, y de cómo la guerra destruye poco a poco todo lo que ellos aman.
+
+La radio, la tecnología, está ahí conectando a los principales personajes, y dando un especial encanto y lucidez a todo el fondo.
+
+Una novela que nos hace pensar en la vida en su conjunto, en la radio, en la amistad y el amor, en la guerra y la deshumanización, en la brutalidad, en aquellos jóvenes camisas pardas, jóvenes y bélicos, inmersos en una vorágine de mentiras, de violencia, de demencia. Del amor desinteresado de un padre, de pequeños héroes que luchan contra el invasor, de la 'visión' del mundo de la niña ciega, a través del tacto, del oído, de los pequeños tesoros que recopila. La novela habla de valentía, de lucha, de sinrazón, de amor, de odio...
+
+En suma, una espléndida novela que se debe leer despacio, que te obliga a pensar, y que no te deja indiferente.`,
+    rating: 5,
+    userId: 'gaudiosomarcojuan@gmail.com',
+    createdAt: Timestamp.fromDate(new Date('2025-12-29T12:00:00Z'))
   }
 ];
 

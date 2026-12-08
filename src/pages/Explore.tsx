@@ -523,6 +523,36 @@ function getRecommendations(lastBook: Book): Recommendation[] {
     ];
   }
 
+  // Anthony Doerr / La luz que no puedes ver / WWII Empathy, Childhood & Occupied France
+  if (
+    authorLower.includes('doerr') ||
+    titleLower.includes('luz que no puedes ver')
+  ) {
+    return [
+      {
+        title: 'El ruiseñor',
+        author: 'Kristin Hannah',
+        reason: `Una inolvidable historia de valentía, resistencia cotidiana y supervivencia en la Francia ocupada por los nazis durante la Segunda Guerra Mundial, con la misma intensidad humana que La luz que no puedes ver.`,
+        coverUrl: '/covers/el-ruisenor.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'La ladrona de libros',
+        author: 'Markus Zusak',
+        reason: `Ambientada en la Alemania nazi, retrata con inmensa ternura y dolor la infancia frente a la guerra, el refugio en las palabras y la humanidad que resiste en medio de la barbarie.`,
+        coverUrl: '/covers/la-ladrona-de-libros.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'Suite francesa',
+        author: 'Irène Némirovsky',
+        reason: `El extraordinario retrato literario de la ocupación alemana en Francia, escrito al filo de los hechos con una lucidez moral y una sensibilidad inolvidables sobre la gente común en tiempos de guerra.`,
+        coverUrl: '/covers/suite-francesa.jpg',
+        coverQuery: '',
+      },
+    ];
+  }
+
   // Al-Ándalus / Córdoba / Jewish & Islamic Medieval World / El puente de Alcántara
   if (
     authorLower.includes('baer') ||
