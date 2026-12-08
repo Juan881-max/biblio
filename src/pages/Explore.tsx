@@ -165,7 +165,7 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'Yo, Claudio',
         author: 'Robert Graves',
         reason: 'La cumbre indiscutible de la novela sobre la Roma imperial. Graves recrea con enorme maestría e ironía la vida cotidiana, las intrigas palaciegas y la corrupción de la dinastía Julio-Claudia.',
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788420651125-L.jpg',
+        coverUrl: '/covers/yo-claudio.jpg',
         coverQuery: '',
       },
     ];
