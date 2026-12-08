@@ -261,7 +261,7 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'Los cañones de Navarone',
         author: 'Alistair MacLean',
         reason: 'La gran obra maestra de comandos especiales e infiltración tras las líneas enemigas en la Segunda Guerra Mundial, con un suspense heroico e incesante.',
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788497597142-L.jpg',
+        coverUrl: '/covers/los-canones-de-navarone.jpg',
         coverQuery: '',
       },
     ];
@@ -346,14 +346,14 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'Los cañones de Navarone',
         author: 'Alistair MacLean',
         reason: 'Un hito del suspense militar ambientado en la Segunda Guerra Mundial. Un grupo selecto debe infiltrarse en una fortaleza enemiga en una carrera contra el reloj cargada de adrenalina.',
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788497597142-L.jpg',
+        coverUrl: '/covers/los-canones-de-navarone.jpg',
         coverQuery: '',
       },
       {
         title: 'Vuelo final',
         author: 'Ken Follett',
         reason: 'Otra obra maestra de intriga bélica de Ken Follett ambientada en 1941. Relata la desesperada misión clandestina para interceptar un radar secreto de los nazis con un ritmo vertiginoso.',
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788497598682-L.jpg',
+        coverUrl: '/covers/vuelo-final.jpg',
         coverQuery: '',
       },
     ];
