@@ -435,7 +435,7 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'Un mundo feliz',
         author: 'Aldous Huxley',
         reason: `El contrapunto perfecto a la distopía orwelliana. Si Orwell advirtió contra la vigilancia violenta y la opresión estatal, Huxley anticipó la dominación a través del placer superficial, el entretenimiento vacío y el conformismo inducido.`,
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788466332477-L.jpg',
+        coverUrl: '/covers/un-mundo-feliz.jpg',
         coverQuery: '',
       },
       {
@@ -449,7 +449,7 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'Nosotros',
         author: 'Yevgueni Zamiatin',
         reason: `La obra pionera de la literatura distópica del siglo XX que inspiró directamente tanto a Orwell como a Huxley. Retrata con ironía y rigor poético el Gran Estado Unificado y el triunfo del colectivismo sobre el individuo.`,
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788439726883-L.jpg',
+        coverUrl: '/covers/nosotros.jpg',
         coverQuery: '',
       },
     ];
