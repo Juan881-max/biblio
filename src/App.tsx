@@ -689,10 +689,16 @@ export default function App() {
         let title = data.title || '';
         let summary = data.summary || '';
         let review = data.review || '';
+        let readDate = data.readDate;
 
         // Correct 'Diosoes y héroesde la antigua Grecia' typo
         if (title.toLowerCase().includes('diosoes') || title.toLowerCase().includes('héroesde')) {
           title = 'Dioses y héroes de la antigua Grecia';
+        }
+
+        // Enforce readDate for Calamares a la romana (15 de Enero de 2026)
+        if (title.toLowerCase().includes('calamares a la romana')) {
+          readDate = '2026-01-15';
         }
 
         // If La tormenta del siglo, enforce exact verbatim user review
@@ -722,7 +728,8 @@ Terrorifico guion del cual salio una miniserie para television, Stephen King en 
           ...data,
           title,
           summary,
-          review
+          review,
+          readDate
         };
       }) as Book[];
 
