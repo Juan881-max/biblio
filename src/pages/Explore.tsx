@@ -127,7 +127,7 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'Almas muertas',
         author: 'Nikolai Gogol',
         reason: 'La obra cumbre de Nikolái Gógol. Una sátira inmortal de la Rusia profunda, donde su ironía mordaz, su retrato costumbrista y su prodigiosa galería de personajes alcanzan la perfección.',
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788437607115-L.jpg',
+        coverUrl: 'https://covers.openlibrary.org/b/id/13935891-L.jpg',
         coverQuery: '',
       },
       {
@@ -151,14 +151,14 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'La plata de Britania',
         author: 'Lindsey Davis',
         reason: 'La primera aventura del detective Marco Didio Falco, donde se inicia la serie explorando la corrupción imperial, las minas de plata y las intrigas políticas del siglo I d. C.',
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788435017121-L.jpg',
+        coverUrl: 'https://covers.openlibrary.org/b/id/13119360-L.jpg',
         coverQuery: '',
       },
       {
         title: 'Sangre romana (Roma Sub Rosa)',
         author: 'Steven Saylor',
         reason: 'Un aclamado misterio detectivesco en la Roma clásica protagonizado por Gordiano el Sabueso, con una reconstrucción histórica insuperable de los bajos fondos y el Foro romano.',
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/97884deb422791-L.jpg',
+        coverUrl: 'https://covers.openlibrary.org/b/id/905543-L.jpg',
         coverQuery: '',
       },
       {
@@ -216,14 +216,14 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'El topo (Tinker Tailor Soldier Spy)',
         author: 'John le Carré',
         reason: 'La obra cumbre de George Smiley investigando a un topo soviético en lo más alto del servicio secreto británico. Comparte el realismo gris, la hondura psicológica y el rigor documental de El espía que surgió del frío.',
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/97884deb422784-L.jpg',
+        coverUrl: 'https://covers.openlibrary.org/b/id/7021556-L.jpg',
         coverQuery: '',
       },
       {
         title: 'El factor humano',
         author: 'Graham Greene',
         reason: 'Un retrato magistral sobre los dilemas morales, el deber y la amoralidad de las agencias de inteligencia durante la Guerra Fría, narrado por uno de los gigantes de las letras británicas.',
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788497597159-L.jpg',
+        coverUrl: 'https://covers.openlibrary.org/b/id/417434-L.jpg',
         coverQuery: '',
       },
       {
@@ -315,7 +315,7 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'El agente secreto',
         author: 'Joseph Conrad',
         reason: 'La novela clásica por excelencia sobre el anarquismo, el terrorismo político y la intriga diplomática en el Londres de comienzos del siglo XX, explorando el lado oscuro de la conspiración.',
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788420651118-L.jpg',
+        coverUrl: 'https://covers.openlibrary.org/b/id/8239401-L.jpg',
         coverQuery: '',
       },
       {
@@ -369,7 +369,7 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'La niebla (The Mist)',
         author: 'Stephen King',
         reason: 'Una de las cumbres de King sobre una comunidad confinada por una tormenta inexplicable. Explora con maestría cómo el verdadero monstruo surge de la histeria colectiva y el quiebre moral de los vecinos.',
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788401032332-L.jpg',
+        coverUrl: 'https://covers.openlibrary.org/b/id/9330636-L.jpg',
         coverQuery: '',
       },
       {
@@ -383,7 +383,7 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'Fantasmas (Ghost Story)',
         author: 'Peter Straub',
         reason: 'En un pequeño pueblo aislado bajo una implacable ventisca de nieve, un grupo de ancianos oculta un secreto oscuro del pasado que regresa para cobrar venganza. Atmósfera gélida y terror psicológico magistral.',
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788497598859-L.jpg',
+        coverUrl: 'https://covers.openlibrary.org/b/id/4437893-L.jpg',
         coverQuery: '',
       },
     ];
@@ -402,7 +402,7 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'La semilla del diablo (Rosemary\'s Baby)',
         author: 'Ira Levin',
         reason: 'El gran hito contemporáneo del terror psicológico junto a El exorcista. Retrata con maestría la vulnerabilidad, la duda y el horror que se oculta tras la aparente normalidad cotidiana.',
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788497598583-L.jpg',
+        coverUrl: 'https://covers.openlibrary.org/b/id/9159026-L.jpg',
         coverQuery: '',
       },
       {
@@ -416,7 +416,7 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'Drácula',
         author: 'Bram Stoker',
         reason: 'El duelo supremo entre el bien y el mal, la fe y la oscuridad. Una atmósfera gótica inolvidable que sentó las bases eternas del horror sobrenatural en la literatura occidental.',
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788467035414-L.jpg',
+        coverUrl: 'https://covers.openlibrary.org/b/id/12216503-L.jpg',
         coverQuery: '',
       },
     ];
@@ -442,7 +442,7 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'Fahrenheit 451',
         author: 'Ray Bradbury',
         reason: `Una distopía clásica donde los libros están prohibidos y los bomberos se encargan de quemarlos. Comparte la resistencia por preservar el pensamiento libre y la memoria histórica frente al control ideológico.`,
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788497596084-L.jpg',
+        coverUrl: 'https://covers.openlibrary.org/b/id/12993656-L.jpg',
         coverQuery: '',
       },
       {
@@ -478,7 +478,7 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'El triángulo de las Bermudas',
         author: 'Charles Berlitz',
         reason: `El gran clásico que documentó con mapas y testimonios las desapariciones inexplicables de barcos y aviones en esta mítica zona del océano Atlántico.`,
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788401320392-L.jpg',
+        coverUrl: 'https://covers.openlibrary.org/b/id/6880996-L.jpg',
         coverQuery: '',
       },
       {
@@ -515,21 +515,21 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'El puente de Alcántara',
         author: 'Frank Baer',
         reason: `La gran novela de las tres culturas en la España del siglo XI. Un poeta judío, un caballero cristiano y un médico andalusí cruzan sus destinos en un tapiz histórico de una riqueza y un detalle inolvidables.`,
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788435015387-L.jpg',
+        coverUrl: '/covers/el-puente-de-alcantara.png',
         coverQuery: '',
       },
       {
         title: 'El médico',
         author: 'Noah Gordon',
         reason: `La apasionante aventura de Rob Cole en su viaje hacia las grandes escuelas de medicina del mundo islámico medieval junto al maestro Avicena. Una lectura imprescindible sobre la vocación médica en la Edad Media.`,
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788466644266-L.jpg',
+        coverUrl: 'https://covers.openlibrary.org/b/id/13921776-L.jpg',
         coverQuery: '',
       },
       {
         title: 'La mano de Fátima',
         author: 'Ildefonso Falcones',
         reason: `Un fresco monumental sobre el amor, la fe y la tragedia de los moriscos en el sur de España. Recrea con maestría la lucha de un hombre atrapado entre dos mundos y dos religiones.`,
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788425343469-L.jpg',
+        coverUrl: 'https://covers.openlibrary.org/b/id/12339973-L.jpg',
         coverQuery: '',
       },
     ];
@@ -546,7 +546,7 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'La hija del capitán',
         author: 'Aleksandr Pushkin',
         reason: 'La cumbre de la narrativa histórica de Pushkin. Ambientada en la sangrienta rebelión campesina de Pugachov contra Catalina la Grande, combina una emocionante historia de amor, honor y lealtad con un retrato vívido de las contradicciones de la Rusia zarista.',
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788420651262-L.jpg',
+        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788420651132-L.jpg',
         coverQuery: '',
       },
       {
@@ -578,14 +578,14 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'Carpe Diem',
         author: 'Emilio del Río',
         reason: `Una guía amena y luminosa del propio Emilio del Río para aplicar la sabiduría práctica de los clásicos grecolatinos a los dilemas de la vida cotidiana.`,
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788467067163-L.jpg?default=false',
+        coverUrl: '/covers/carpe-diem.jpg',
         coverQuery: '',
       },
       {
         title: 'El infinito en un junco',
         author: 'Irene Vallejo',
         reason: `Un viaje apasionante por la historia de los libros en la Antigüedad clásica que comparte con Calamares a la romana el amor por Grecia, Roma y la divulgación viva.`,
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788491049951-L.jpg',
+        coverUrl: 'https://covers.openlibrary.org/b/id/9689877-L.jpg',
         coverQuery: '',
       },
       {
@@ -710,7 +710,7 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'El infinito en un junco',
         author: 'Irene Vallejo',
         reason: `Irene Vallejo narra con una prosa luminosa la historia de los libros en la Antigüedad grecorromana. Comparte con "${lastBook.title}" esa pasión por el mundo clásico y la transmisión del conocimiento a través de los siglos.`,
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788491049951-L.jpg',
+        coverUrl: 'https://covers.openlibrary.org/b/id/9689877-L.jpg',
         coverQuery: '',
       },
       {
@@ -724,7 +724,7 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'Pequeña historia de la mitología clásica',
         author: 'Emilio del Río',
         reason: `Un recorrido ágil y lleno de humor por los grandes mitos griegos y romanos. El estilo divulgativo de Emilio del Río conecta perfectamente con el espíritu de "${lastBook.title}" y hace que la cultura clásica resulte cercana e irresistible.`,
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788467072471-L.jpg',
+        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788467072471-L.jpg?default=false',
         coverQuery: '',
       },
     ];
@@ -744,14 +744,14 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'La chica del tren',
         author: 'Paula Hawkins',
         reason: `Un thriller psicológico de narrativa adictiva y giros inesperados. Si "${lastBook.title}" te mantuvo en vilo, la voz rota y fascinante de su protagonista te enganchará desde el primer capítulo.`,
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788408141785-L.jpg',
+        coverUrl: 'https://covers.openlibrary.org/b/id/7350360-L.jpg',
         coverQuery: '',
       },
       {
         title: 'Verity',
         author: 'Colleen Hoover',
         reason: `Oscuro, perturbador y de una tensión sostenida hasta la última línea. Comparte con "${lastBook.title}" esa capacidad de poner en cuestión a todos los personajes y no soltar al lector bajo ningún concepto.`,
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788408259305-L.jpg',
+        coverUrl: 'https://covers.openlibrary.org/b/id/8747160-L.jpg',
         coverQuery: '',
       },
       {
@@ -770,7 +770,7 @@ function getRecommendations(lastBook: Book): Recommendation[] {
       title: 'El infinito en un junco',
       author: 'Irene Vallejo',
       reason: `Una joya de la literatura contemporánea en español que mezcla ensayo, memoria y narración histórica con una elegancia poco habitual. Si "${lastBook.title}" te dejó con ganas de más, este libro te recompensará con creces.`,
-      coverUrl: 'https://covers.openlibrary.org/b/isbn/9788491049951-L.jpg',
+      coverUrl: 'https://covers.openlibrary.org/b/id/9689877-L.jpg',
       coverQuery: '',
     },
     {
@@ -809,6 +809,9 @@ const RecommendationCard: React.FC<{ rec: Recommendation; index: number }> = ({ 
             alt={rec.title}
             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
             onError={() => setImgError(true)}
+            onLoad={(e) => {
+              if (e.currentTarget.naturalWidth < 10) setImgError(true);
+            }}
             referrerPolicy="no-referrer"
           />
         ) : (
