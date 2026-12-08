@@ -376,7 +376,7 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'El terror (The Terror)',
         author: 'Dan Simmons',
         reason: 'Una expedición atrapada en el hielo polar ártico enfrentándose a una entidad sobrenatural implacable y al frío glacial. Aislamiento extremo, tensión atmosférica y lucha psicológica por la supervivencia.',
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788466637381-L.jpg',
+        coverUrl: '/covers/el-terror.jpg',
         coverQuery: '',
       },
       {
