@@ -12,6 +12,122 @@ interface HomeProps {
   user: FirebaseUser | null;
 }
 
+const SPANISH_MONTHS: Record<string, number> = {
+  ene: 0,
+  enero: 0,
+  feb: 1,
+  febrero: 1,
+  mar: 2,
+  marzo: 2,
+  abr: 3,
+  abril: 3,
+  may: 4,
+  mayo: 4,
+  jun: 5,
+  junio: 5,
+  jul: 6,
+  julio: 6,
+  ago: 7,
+  agosto: 7,
+  sep: 8,
+  sept: 8,
+  septiembre: 8,
+  setiembre: 8,
+  oct: 9,
+  octubre: 9,
+  nov: 10,
+  noviembre: 10,
+  dic: 11,
+  diciembre: 11,
+  jan: 0,
+  apr: 3,
+  aug: 7,
+  dec: 11,
+};
+
+function parseReadDateSafe(dateStr?: string): Date | null {
+  if (!dateStr) return null;
+  const raw = dateStr.trim();
+  if (!raw) return null;
+
+  // 1. Formato ISO: YYYY-MM-DD (o YYYY-MM-DDTHH:mm...)
+  const isoMatch = raw.match(/^(\d{4})-(\d{1,2})-(\d{1,2})(?:[T\s].*)?$/);
+  if (isoMatch) {
+    const year = Number(isoMatch[1]);
+    const month = Number(isoMatch[2]) - 1;
+    const day = Number(isoMatch[3]);
+    const date = new Date(year, month, day);
+    if (date.getFullYear() === year && date.getMonth() === month && date.getDate() === day) {
+      return date;
+    }
+    return null;
+  }
+
+  // 2. Formato numérico DD/MM/YYYY o DD-MM-YYYY
+  const dmyMatch = raw.match(/^(\d{1,2})[/-](\d{1,2})[/-](\d{4})$/);
+  if (dmyMatch) {
+    const day = Number(dmyMatch[1]);
+    const month = Number(dmyMatch[2]) - 1;
+    const year = Number(dmyMatch[3]);
+    const date = new Date(year, month, day);
+    if (date.getFullYear() === year && date.getMonth() === month && date.getDate() === day) {
+      return date;
+    }
+    return null;
+  }
+
+  // 3. Formato en español: "15 dic 2026", "1 jun 2026", "2 de agosto de 2026", etc.
+  const normalized = raw
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[.,]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  const textMatch = normalized.match(/^(\d{1,2})\s+(?:de\s+)?([a-z]+)\s+(?:de\s+|del\s+)?(\d{4})$/);
+  if (textMatch) {
+    const day = Number(textMatch[1]);
+    const monthKey = textMatch[2];
+    const year = Number(textMatch[3]);
+    const month = SPANISH_MONTHS[monthKey];
+    if (month !== undefined) {
+      const date = new Date(year, month, day);
+      if (date.getFullYear() === year && date.getMonth() === month && date.getDate() === day) {
+        return date;
+      }
+    }
+    return null;
+  }
+
+  // 4. Último recurso con Date nativo si el formato es estándar válido
+  const fallback = new Date(raw);
+  return Number.isNaN(fallback.getTime()) ? null : fallback;
+}
+
+function getBookSortTimestamp(book: Book): number {
+  const parsed = parseReadDateSafe(book.readDate);
+  if (parsed) return parsed.getTime();
+  return Number.NEGATIVE_INFINITY;
+}
+
+function getCreatedAtTimestamp(book: Book): number {
+  const created = book.createdAt as unknown as { toMillis?: () => number; seconds?: number } | undefined;
+  if (created && typeof created.toMillis === 'function') {
+    return created.toMillis();
+  }
+  if (created && typeof created.seconds === 'number') {
+    return created.seconds * 1000;
+  }
+  return 0;
+}
+
+interface YearGroup {
+  yearKey: string;
+  label: string;
+  books: Book[];
+}
+
 export default function Home({ books, onAddBook, user }: HomeProps) {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [searchTerm, setSearchTerm] = useState('');
@@ -20,29 +136,65 @@ export default function Home({ books, onAddBook, user }: HomeProps) {
   const navigate = useNavigate();
 
   const filteredBooks = useMemo(() => {
-    return books.filter((book) => {
-      const q = searchTerm.toLowerCase().trim();
-      const matchesSearch =
-        !q ||
-        book.title.toLowerCase().includes(q) ||
-        book.author.toLowerCase().includes(q) ||
-        (book.review && book.review.toLowerCase().includes(q)) ||
-        (book.summary && book.summary.toLowerCase().includes(q));
+    const q = searchTerm.toLowerCase().trim();
 
-      const matchesRating = ratingFilter === null || book.rating === ratingFilter;
+    return books
+      .filter((book) => {
+        const matchesSearch =
+          !q ||
+          book.title.toLowerCase().includes(q) ||
+          book.author.toLowerCase().includes(q) ||
+          (book.review && book.review.toLowerCase().includes(q)) ||
+          (book.summary && book.summary.toLowerCase().includes(q));
 
-      return matchesSearch && matchesRating;
-    });
+        const matchesRating = ratingFilter === null || book.rating === ratingFilter;
+
+        return matchesSearch && matchesRating;
+      })
+      .sort((a, b) => {
+        const timeDiff = getBookSortTimestamp(b) - getBookSortTimestamp(a);
+        if (timeDiff !== 0) return timeDiff;
+
+        const createdDiff = getCreatedAtTimestamp(b) - getCreatedAtTimestamp(a);
+        if (createdDiff !== 0) return createdDiff;
+
+        return a.title.localeCompare(b.title, 'es');
+      });
   }, [books, searchTerm, ratingFilter]);
+
+  const booksByYear = useMemo<YearGroup[]>(() => {
+    const groupsMap = new Map<string, Book[]>();
+
+    for (const book of filteredBooks) {
+      const parsedDate = parseReadDateSafe(book.readDate);
+      const yearKey = parsedDate ? String(parsedDate.getFullYear()) : 'undated';
+
+      const existing = groupsMap.get(yearKey);
+      if (existing) {
+        existing.push(book);
+      } else {
+        groupsMap.set(yearKey, [book]);
+      }
+    }
+
+    return Array.from(groupsMap.entries())
+      .sort(([yearA], [yearB]) => {
+        if (yearA === 'undated') return 1;
+        if (yearB === 'undated') return -1;
+        return Number(yearB) - Number(yearA);
+      })
+      .map(([yearKey, groupBooks]) => ({
+        yearKey,
+        label: yearKey === 'undated' ? 'Sin fecha' : yearKey,
+        books: groupBooks,
+      }));
+  }, [filteredBooks]);
 
   const formatReadDate = (dateStr?: string) => {
     if (!dateStr) return null;
-    try {
-      const d = new Date(dateStr + 'T00:00:00');
-      return d.toLocaleDateString('es-ES', { day: 'numeric', month: 'short', year: 'numeric' });
-    } catch {
-      return dateStr;
-    }
+    const parsed = parseReadDateSafe(dateStr);
+    if (!parsed) return dateStr;
+    return parsed.toLocaleDateString('es-ES', { day: 'numeric', month: 'short', year: 'numeric' });
   };
 
   return (
@@ -260,130 +412,152 @@ export default function Home({ books, onAddBook, user }: HomeProps) {
               </p>
             )}
           </div>
-        ) : viewMode === 'reviews' ? (
-          /* ── Rich Review Card View: Reviews are prominently displayed ── */
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
-            {filteredBooks.map((book, index) => (
-              <motion.article
-                key={book.id}
-                initial={{ opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: index * 0.04 }}
-                onClick={() => navigate(`/book/${book.id}`)}
-                className="cursor-pointer group bg-white rounded-2xl border border-slate-200 hover:border-library-blue/40 p-5 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between"
-              >
-                <div>
-                  {/* Top Bar: Cover thumbnail + Title, Author, Stars, Date */}
-                  <div className="flex gap-4 items-start">
-                    <div className="w-20 h-28 flex-shrink-0 rounded-lg overflow-hidden shadow-md border border-slate-200 bg-slate-100 relative">
-                      <img
-                        src={book.coverUrl}
-                        alt={book.title}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                        referrerPolicy="no-referrer"
-                      />
-                    </div>
-                    <div className="flex-grow min-w-0">
-                      <div className="flex items-center justify-between gap-2">
-                        <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">
-                          {book.review?.trim() ? 'Reseña' : 'Sinopsis'}
-                        </span>
-                        {book.readDate && (
-                          <span className="flex items-center gap-1 text-[11px] text-slate-400">
-                            <Calendar size={12} />
-                            {formatReadDate(book.readDate)}
-                          </span>
-                        )}
-                      </div>
-                      <h3 className="font-serif text-lg font-bold text-slate-800 group-hover:text-library-blue transition-colors line-clamp-1 mt-1">
-                        {book.title}
-                      </h3>
-                      <p className="text-xs text-slate-500 italic font-medium">{book.author}</p>
-                      <div className="flex items-center gap-1 mt-2">
-                        {[...Array(5)].map((_, i) => (
-                          <Star
-                            key={i}
-                            size={13}
-                            className={cn(i < book.rating ? "fill-amber-400 text-amber-400" : "text-slate-200")}
-                          />
-                        ))}
-                        <span className="text-xs font-semibold text-slate-600 ml-1">
-                          {book.rating}/5
-                        </span>
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* Review Text Excerpt */}
-                  {book.review ? (
-                    <div className="mt-4 p-3.5 bg-parchment/60 rounded-xl border border-amber-200/40 relative">
-                      <Quote size={20} className="text-amber-500/30 absolute top-2 right-2" />
-                      <p className="text-xs sm:text-sm text-slate-700 italic leading-relaxed line-clamp-3">
-                        "{book.review.replace(/\*\*([^*]+)\*\*/g, '$1')}"
-                      </p>
-                    </div>
-                  ) : book.summary ? (
-                    <div className="mt-4 p-3.5 bg-slate-50 rounded-xl border border-slate-100">
-                      <p className="text-xs text-slate-600 line-clamp-3 leading-relaxed">
-                        {book.summary}
-                      </p>
-                    </div>
-                  ) : null}
-                </div>
-
-                {/* Footer: Read Full Review Link */}
-                <div className="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
-                  <span className="text-xs font-semibold text-library-blue group-hover:underline flex items-center gap-1">
-                    Leer reseña completa
-                    <ChevronRight size={14} className="group-hover:translate-x-0.5 transition-transform" />
-                  </span>
-                  <span className="text-[11px] text-slate-400">
-                    Ver análisis detallado
-                  </span>
-                </div>
-              </motion.article>
-            ))}
-          </div>
         ) : (
-          /* ── Compact Covers Grid View ── */
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6 mt-6">
-            {filteredBooks.map((book, index) => (
-              <motion.div
-                key={book.id}
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: index * 0.04 }}
-                whileHover={{ y: -6 }}
-                onClick={() => navigate(`/book/${book.id}`)}
-                className="cursor-pointer group"
-              >
-                <div className="aspect-[2/3] book-parchment rounded-lg overflow-hidden mb-3 transition-shadow group-hover:shadow-2xl relative border border-slate-200">
-                  <img
-                    src={book.coverUrl}
-                    alt={book.title}
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                    referrerPolicy="no-referrer"
-                  />
-                  <div className="absolute inset-0 bg-library-blue/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-3 text-center">
-                    <span className="bg-white text-library-blue px-3 py-1.5 rounded-full text-xs font-bold shadow-lg">
-                      Ver Reseña
-                    </span>
+          <div className="mt-8 space-y-12">
+            {booksByYear.map((group) => (
+              <section key={group.yearKey} aria-labelledby={`year-heading-${group.yearKey}`}>
+                <div className="flex items-baseline gap-3 sm:gap-4 mb-6">
+                  <h3
+                    id={`year-heading-${group.yearKey}`}
+                    className="font-serif text-2xl sm:text-3xl font-bold text-library-dark tracking-tight tabular-nums shrink-0"
+                  >
+                    {group.label}
+                  </h3>
+                  <span className="text-xs sm:text-sm font-sans text-slate-500 tabular-nums shrink-0">
+                    <span aria-hidden="true" className="mr-2 text-library-blue/40">·</span>
+                    {group.books.length} {group.books.length === 1 ? 'libro' : 'libros'}
+                  </span>
+                  <div className="h-px flex-1 bg-library-blue/15 self-center" aria-hidden="true" />
+                </div>
+
+                {viewMode === 'reviews' ? (
+                  /* ── Rich Review Card View: Reviews are prominently displayed ── */
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    {group.books.map((book, index) => (
+                      <motion.article
+                        key={book.id}
+                        initial={{ opacity: 0, y: 16 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ delay: Math.min(index, 8) * 0.03 }}
+                        onClick={() => navigate(`/book/${book.id}`)}
+                        className="cursor-pointer group bg-white rounded-2xl border border-slate-200 hover:border-library-blue/40 p-5 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between"
+                      >
+                        <div>
+                          {/* Top Bar: Cover thumbnail + Title, Author, Stars, Date */}
+                          <div className="flex gap-4 items-start">
+                            <div className="w-20 h-28 flex-shrink-0 rounded-lg overflow-hidden shadow-md border border-slate-200 bg-slate-100 relative">
+                              <img
+                                src={book.coverUrl}
+                                alt={book.title}
+                                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                                referrerPolicy="no-referrer"
+                              />
+                            </div>
+                            <div className="flex-grow min-w-0">
+                              <div className="flex items-center justify-between gap-2">
+                                <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">
+                                  {book.review?.trim() ? 'Reseña' : 'Sinopsis'}
+                                </span>
+                                {book.readDate && (
+                                  <span className="flex items-center gap-1 text-[11px] text-slate-400">
+                                    <Calendar size={12} />
+                                    {formatReadDate(book.readDate)}
+                                  </span>
+                                )}
+                              </div>
+                              <h3 className="font-serif text-lg font-bold text-slate-800 group-hover:text-library-blue transition-colors line-clamp-1 mt-1">
+                                {book.title}
+                              </h3>
+                              <p className="text-xs text-slate-500 italic font-medium">{book.author}</p>
+                              <div className="flex items-center gap-1 mt-2">
+                                {[...Array(5)].map((_, i) => (
+                                  <Star
+                                    key={i}
+                                    size={13}
+                                    className={cn(i < book.rating ? "fill-amber-400 text-amber-400" : "text-slate-200")}
+                                  />
+                                ))}
+                                <span className="text-xs font-semibold text-slate-600 ml-1">
+                                  {book.rating}/5
+                                </span>
+                              </div>
+                            </div>
+                          </div>
+
+                          {/* Review Text Excerpt */}
+                          {book.review ? (
+                            <div className="mt-4 p-3.5 bg-parchment/60 rounded-xl border border-amber-200/40 relative">
+                              <Quote size={20} className="text-amber-500/30 absolute top-2 right-2" />
+                              <p className="text-xs sm:text-sm text-slate-700 italic leading-relaxed line-clamp-3">
+                                "{book.review.replace(/\*\*([^*]+)\*\*/g, '$1')}"
+                              </p>
+                            </div>
+                          ) : book.summary ? (
+                            <div className="mt-4 p-3.5 bg-slate-50 rounded-xl border border-slate-100">
+                              <p className="text-xs text-slate-600 line-clamp-3 leading-relaxed">
+                                {book.summary}
+                              </p>
+                            </div>
+                          ) : null}
+                        </div>
+
+                        {/* Footer: Read Full Review Link */}
+                        <div className="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+                          <span className="text-xs font-semibold text-library-blue group-hover:underline flex items-center gap-1">
+                            Leer reseña completa
+                            <ChevronRight size={14} className="group-hover:translate-x-0.5 transition-transform" />
+                          </span>
+                          <span className="text-[11px] text-slate-400">
+                            Ver análisis detallado
+                          </span>
+                        </div>
+                      </motion.article>
+                    ))}
                   </div>
-                </div>
-                <h3 className="font-serif text-sm font-bold leading-tight text-slate-800 group-hover:text-library-blue transition-colors line-clamp-1">
-                  {book.title}
-                </h3>
-                <p className="text-xs text-slate-500 italic line-clamp-1">{book.author}</p>
-                <div className="flex gap-0.5 mt-1.5">
-                  {[...Array(5)].map((_, i) => (
-                    <Star
-                      key={i}
-                      size={11}
-                      className={cn(i < book.rating ? "fill-amber-400 text-amber-400" : "text-slate-300")}
-                    />
-                  ))}
-                </div>
-              </motion.div>
+                ) : (
+                  /* ── Compact Covers Grid View ── */
+                  <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6">
+                    {group.books.map((book, index) => (
+                      <motion.div
+                        key={book.id}
+                        initial={{ opacity: 0, y: 20 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ delay: Math.min(index, 10) * 0.03 }}
+                        whileHover={{ y: -6 }}
+                        onClick={() => navigate(`/book/${book.id}`)}
+                        className="cursor-pointer group"
+                      >
+                        <div className="aspect-[2/3] book-parchment rounded-lg overflow-hidden mb-3 transition-shadow group-hover:shadow-2xl relative border border-slate-200">
+                          <img
+                            src={book.coverUrl}
+                            alt={book.title}
+                            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                            referrerPolicy="no-referrer"
+                          />
+                          <div className="absolute inset-0 bg-library-blue/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-3 text-center">
+                            <span className="bg-white text-library-blue px-3 py-1.5 rounded-full text-xs font-bold shadow-lg">
+                              Ver Reseña
+                            </span>
+                          </div>
+                        </div>
+                        <h3 className="font-serif text-sm font-bold leading-tight text-slate-800 group-hover:text-library-blue transition-colors line-clamp-1">
+                          {book.title}
+                        </h3>
+                        <p className="text-xs text-slate-500 italic line-clamp-1">{book.author}</p>
+                        <div className="flex gap-0.5 mt-1.5">
+                          {[...Array(5)].map((_, i) => (
+                            <Star
+                              key={i}
+                              size={11}
+                              className={cn(i < book.rating ? "fill-amber-400 text-amber-400" : "text-slate-300")}
+                            />
+                          ))}
+                        </div>
+                      </motion.div>
+                    ))}
+                  </div>
+                )}
+              </section>
             ))}
           </div>
         )}
