@@ -120,7 +120,7 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'La hija del capitán',
         author: 'Aleksandr Pushkin',
         reason: 'La gran novela histórica rusa sobre los levantamientos cosacos de Pugachov en la frontera imperial, repleta de honor, lealtad y aventura épica en la línea de Taras Bulba.',
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788420651132-L.jpg',
+        coverUrl: '/covers/la-hija-del-capitan.jpg',
         coverQuery: '',
       },
       {
@@ -546,21 +546,21 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'La hija del capitán',
         author: 'Aleksandr Pushkin',
         reason: 'La cumbre de la narrativa histórica de Pushkin. Ambientada en la sangrienta rebelión campesina de Pugachov contra Catalina la Grande, combina una emocionante historia de amor, honor y lealtad con un retrato vívido de las contradicciones de la Rusia zarista.',
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788420651132-L.jpg',
+        coverUrl: '/covers/la-hija-del-capitan.jpg',
         coverQuery: '',
       },
       {
         title: 'Un héroe de nuestro tiempo',
         author: 'Mijaíl Lérmontov',
         reason: 'Publicada poco después de las obras de Pushkin, es la primera gran novela psicológica de las letras rusas. Su protagonista Pechorin encarna el desencanto, el orgullo y el dilema moral de la juventud aristocrática decimonónica en el Cáucaso.',
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788437604435-L.jpg',
+        coverUrl: '/covers/un-heroe-de-nuestro-tiempo.jpg',
         coverQuery: '',
       },
       {
         title: 'Relatos de San Petersburgo',
         author: 'Nikolái Gógol',
         reason: 'Contiene obras maestras como "El capote" y "La nariz". Heredero directo de la prosa ágil de Pushkin, Gógol retrata con humor corrosivo, compasión y fantasía la vida de los modestos funcionarios y las desigualdades de la sociedad rusa.',
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788420674261-L.jpg',
+        coverUrl: '/covers/relatos-de-san-petersburgo.jpg',
         coverQuery: '',
       },
     ];
