@@ -660,50 +660,16 @@ function getRecommendations(lastBook: Book): Recommendation[] {
     ];
   }
 
-  // Historical fiction / Castles / Ancient & Medieval world
-  if (
-    titleLower.includes('castillo') ||
-    authorLower.includes('vandenberg') ||
-    authorLower.includes('graves') ||
-    titleLower.includes('escarabajo') ||
-    titleLower.includes('egipto') ||
-    titleLower.includes('roma') ||
-    titleLower.includes('grecia') ||
-    titleLower.includes('clásic')
-  ) {
-    return [
-      {
-        title: 'El nombre de la rosa',
-        author: 'Umberto Eco',
-        reason: `Eco construye en esta novela una investigación medieval tan densa y apasionante como las tramas históricas que disfrutas. Si te cautivó "${lastBook.title}", este laberinto de misterio y erudición te atrapará desde la primera página.`,
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788408163435-L.jpg',
-        coverQuery: '',
-      },
-      {
-        title: 'Memorias de Adriano',
-        author: 'Marguerite Yourcenar',
-        reason: `Un retrato íntimo y magistral del mundo romano escrito en primera persona. La misma mirada hacia la Antigüedad que caracteriza la obra de "${lastBook.author}", pero desde una voz femenina de una lucidez extraordinaria.`,
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788435010719-L.jpg',
-        coverQuery: '',
-      },
-      {
-        title: 'Egipto, la gran civilización',
-        author: 'Jean Vercoutter',
-        reason: `Si el trasfondo histórico de "${lastBook.title}" te despertó la curiosidad por el mundo antiguo, esta obra de divulgación rigurosa y accesible te abrirá las puertas de Egipto como nunca antes lo habías visto.`,
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788446004653-L.jpg',
-        coverQuery: '',
-      },
-    ];
-  }
-
-  // Classic literature / mythology
+  // Classic literature / mythology (Dioses y héroes de la antigua Grecia - Robert Graves)
   if (
     titleLower.includes('mitolog') ||
     titleLower.includes('dioses') ||
     titleLower.includes('heroes') ||
     titleLower.includes('héroe') ||
     titleLower.includes('odisea') ||
-    titleLower.includes('iliada')
+    titleLower.includes('iliada') ||
+    titleLower.includes('grecia') ||
+    authorLower.includes('graves')
   ) {
     return [
       {
@@ -717,14 +683,48 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'Circe',
         author: 'Madeline Miller',
         reason: `Una reescritura feminista y emocionalmente poderosa de la mitología griega. Si los dioses y héroes de "${lastBook.title}" te fascinaron, Circe te ofrecerá la misma magia desde una perspectiva completamente fresca y moderna.`,
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788418184123-L.jpg',
+        coverUrl: '/covers/circe.jpg',
         coverQuery: '',
       },
       {
         title: 'Pequeña historia de la mitología clásica',
         author: 'Emilio del Río',
         reason: `Un recorrido ágil y lleno de humor por los grandes mitos griegos y romanos. El estilo divulgativo de Emilio del Río conecta perfectamente con el espíritu de "${lastBook.title}" y hace que la cultura clásica resulte cercana e irresistible.`,
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788467072471-L.jpg?default=false',
+        coverUrl: '/covers/pequena-historia-mitologia.jpg',
+        coverQuery: '',
+      },
+    ];
+  }
+
+  // Historical fiction / Castles / Ancient & Medieval world
+  if (
+    titleLower.includes('castillo') ||
+    authorLower.includes('vandenberg') ||
+    titleLower.includes('escarabajo') ||
+    titleLower.includes('egipto') ||
+    titleLower.includes('roma') ||
+    titleLower.includes('clásic')
+  ) {
+    return [
+      {
+        title: 'El nombre de la rosa',
+        author: 'Umberto Eco',
+        reason: `Eco construye en esta novela una investigación medieval tan densa y apasionante como las tramas históricas que disfrutas. Si te cautivó "${lastBook.title}", este laberinto de misterio y erudición te atrapará desde la primera página.`,
+        coverUrl: '/covers/el-nombre-de-la-rosa.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'Memorias de Adriano',
+        author: 'Marguerite Yourcenar',
+        reason: `Un retrato íntimo y magistral del mundo romano escrito en primera persona. La misma mirada hacia la Antigüedad que caracteriza la obra de "${lastBook.author}", pero desde una voz femenina de una lucidez extraordinaria.`,
+        coverUrl: '/covers/memorias-de-adriano.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'Egipto, la gran civilización',
+        author: 'Jean Vercoutter',
+        reason: `Si el trasfondo histórico de "${lastBook.title}" te despertó la curiosidad por el mundo antiguo, esta obra de divulgación rigurosa y accesible te abrirá las puertas de Egipto como nunca antes lo habías visto.`,
+        coverUrl: '/covers/egipto-gran-civilizacion.jpg',
         coverQuery: '',
       },
     ];
