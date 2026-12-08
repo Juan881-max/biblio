@@ -213,17 +213,17 @@ function getRecommendations(lastBook: Book): Recommendation[] {
   ) {
     return [
       {
-        title: 'El topo (Tinker Tailor Soldier Spy)',
+        title: 'El topo',
         author: 'John le Carré',
         reason: 'La obra cumbre de George Smiley investigando a un topo soviético en lo más alto del servicio secreto británico. Comparte el realismo gris, la hondura psicológica y el rigor documental de El espía que surgió del frío.',
-        coverUrl: 'https://covers.openlibrary.org/b/id/7021556-L.jpg',
+        coverUrl: '/covers/el-topo.jpg',
         coverQuery: '',
       },
       {
         title: 'El factor humano',
         author: 'Graham Greene',
         reason: 'Un retrato magistral sobre los dilemas morales, el deber y la amoralidad de las agencias de inteligencia durante la Guerra Fría, narrado por uno de los gigantes de las letras británicas.',
-        coverUrl: 'https://covers.openlibrary.org/b/id/417434-L.jpg',
+        coverUrl: '/covers/el-factor-humano.jpg',
         coverQuery: '',
       },
       {
