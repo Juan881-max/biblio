@@ -286,6 +286,15 @@ const CUSTOM_AUTHORS: Record<string, Partial<AuthorInfo>> = {
     ],
     birth_date: '1944',
     death_date: '2020',
+  },
+  'Pedro Jesús Fernández': {
+    bio: 'Pedro Jesús Fernández (Albacete, 1956 - Santiago de Chile, 2021) fue un escritor, historiador del arte, periodista y diplomático español, especialmente recordado por su aclamada novela histórica "Peón de rey" (1998).\n\n📚 Biografía y obra\n\n- Licenciado en Historia del Arte, ejerció la docencia en la Universidad Complutense de Madrid y fue subdirector general adjunto del Museo Nacional del Prado, además de responsable de exposiciones y museos en la Junta de Andalucía.\n- Su profundo conocimiento de la arquitectura medieval, las catedrales góticas, el simbolismo en piedra y el patrimonio monumental hispánico brilla con especial intensidad en Peón de rey, novela ambientada en la Castilla de Alfonso X el Sabio y el Camino de Santiago.\n- Como miembro del Cuerpo Superior de Administradores Civiles del Estado desarrolló una larga trayectoria diplomática y cultural en México, Roma, Buenos Aires y Santiago de Chile, colaborando también como cronista de viajes en el suplemento El Viajero de El País.\n- Publicó también la novela Tela de juicio (2000) y diversos estudios sobre Velázquez, Goya y pintura contemporánea.\n\n👉 En resumen: Un autor imprescindible que unió su erudición en historia del arte con el pulso de la novela de intriga medieval, revelando el significado oculto tras catedrales, pórticos y monumentos históricos.',
+    top_works: [
+      'Peón de rey',
+      'Tela de juicio'
+    ],
+    birth_date: '1956',
+    death_date: '2021',
   }
 };
 

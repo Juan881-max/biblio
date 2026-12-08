@@ -491,6 +491,38 @@ function getRecommendations(lastBook: Book): Recommendation[] {
     ];
   }
 
+  // Pedro Jesús Fernández / Peón de Rey / Medieval Castilla, Camino de Santiago & Cathedrals
+  if (
+    authorLower.includes('pedro jesús') ||
+    authorLower.includes('pedro jesus') ||
+    titleLower.includes('peón de rey') ||
+    titleLower.includes('peon de rey')
+  ) {
+    return [
+      {
+        title: 'El escalón 33',
+        author: 'Luis Zueco',
+        reason: `Comparte con Peón de rey la fascinación por los secretos arquitectónicos medievales, las marcas de cantero y una investigación histórica llena de misterios a través de castillos y fortalezas de España.`,
+        coverUrl: '/covers/el-escalon-33.png',
+        coverQuery: '',
+      },
+      {
+        title: 'La catedral del mar',
+        author: 'Ildefonso Falcones',
+        reason: `Una monumental recreación de la España medieval centrada en la construcción de una gran iglesia gótica, los gremios de canteros, las intrigas de poder y la vida cotidiana de la época.`,
+        coverUrl: '/covers/la-catedral-del-mar.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'El puente de Alcántara',
+        author: 'Frank Baer',
+        reason: `Un apasionante fresco histórico de la Península Ibérica medieval que, al igual que Peón de rey, retrata con enorme detalle la convivencia y los conflictos entre cristianos, judíos y musulmanes.`,
+        coverUrl: '/covers/el-puente-de-alcantara.png',
+        coverQuery: '',
+      },
+    ];
+  }
+
   // Al-Ándalus / Córdoba / Jewish & Islamic Medieval World / El puente de Alcántara
   if (
     authorLower.includes('baer') ||

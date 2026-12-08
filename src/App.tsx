@@ -663,6 +663,28 @@ Solamente una pequeña mejora de vida, ya haria que el libro fuese imprescindibl
     rating: 5,
     userId: 'gaudiosomarcojuan@gmail.com',
     createdAt: Timestamp.fromDate(new Date('2026-12-08T12:00:00Z'))
+  },
+  {
+    id: 'peon-de-rey-pedro-jesus-fernandez',
+    title: 'Peón de Rey',
+    author: 'Pedro Jesús Fernández',
+    coverUrl: '/covers/peon-de-rey.png',
+    readDate: '2025-10-04',
+    summary: `Peón de rey es una novela histórica ambientada en la Castilla del siglo XIII, durante el reinado de Alfonso X el Sabio. El protagonista, el monje dominico Raoul de Hinault, llega a España con una misión diplomática, pero acaba investigando un misterioso asesinato relacionado con la corte real.
+
+A medida que recorre el Camino de Santiago, descubre una compleja red de intrigas políticas, ambiciones y luchas de poder. La novela combina suspense, aventuras e investigación con una cuidada recreación de la España medieval, mostrando la convivencia entre cristianos, judíos y musulmanes.`,
+    review: `Ambientada en la España del siglo XIII, esta novela sigue los pasos de un monje Raould de Hinault, un clerigo de la Universidad de Paris, enviado a la corte de Alfonso X el Sabio.
+En el camino, sus pasos le llevan a hacer el Camino de Santiago, donde vivira intresantes aventuras, y ayudara a desentrañar un crimen.
+
+Las descripciones que se hacen del Camino en cuanto a monumentos, catedrales y diferentes habitos y costumbres de la epoca, son absolutamente interesantes, al menos para mi tras hacer el Camino.
+La trama es cautivadora y verosimil, los personajes estan dotados de realismo, y todo esto se traduce en una novela que te atrapa. Tecnica y bien ambientada, aporta datos muy interantes sobre la construccion de catedrales y sus diferentes formas de esculpir en piedra las mas diversas imagenes en porticos y el interior. Muestran su significado, de una forma muy didactica.
+
+Cabe destacar, que se nos muestra mucha informacion sobre diferentes monumentos, al final del libro sobre La Alhambra de Granada, detalles muy curiosos, que por desconocimiento cuando vemos un gran monumento se nos escapan, de ahi la necesidad de informarse bien antes de ver estos grandes monumentos, para poder apreciarlos en todo su valor.
+
+En resumen, un buen libro, que se puede reeler, regalar o aconsejar como compra.`,
+    rating: 3,
+    userId: 'gaudiosomarcojuan@gmail.com',
+    createdAt: Timestamp.fromDate(new Date('2025-10-04T12:00:00Z'))
   }
 ];
 
