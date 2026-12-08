@@ -468,24 +468,24 @@ function getRecommendations(lastBook: Book): Recommendation[] {
   ) {
     return [
       {
-        title: 'El misterio de Tutankamón',
+        title: 'Tutankhamón. Los tesoros de la tumba',
         author: 'Zahi Hawass',
         reason: `El gran egiptólogo mundial desvela el fascinante hallazgo de Howard Carter, los tesoros de la tumba de Tutankamón y la realidad histórica tras la célebre maldición de los faraones.`,
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788408076643-L.jpg',
+        coverUrl: '/covers/tutankhamon-zahi-hawass.jpg',
         coverQuery: '',
       },
       {
         title: 'El triángulo de las Bermudas',
         author: 'Charles Berlitz',
         reason: `El gran clásico que documentó con mapas y testimonios las desapariciones inexplicables de barcos y aviones en esta mítica zona del océano Atlántico.`,
-        coverUrl: 'https://covers.openlibrary.org/b/id/6880996-L.jpg',
+        coverUrl: '/covers/el-triangulo-de-las-bermudas.jpg',
         coverQuery: '',
       },
       {
-        title: 'Grandes enigmas de la historia',
+        title: 'Grandes misterios de la arqueología',
         author: 'Jesús Callejo',
-        reason: `Un exhaustivo y apasionante viaje por los mitos olvidados, civilizaciones perdidas y misterios arqueológicos más asombrosos del planeta.`,
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788497344982-L.jpg',
+        reason: `Un exhaustivo y apasionante viaje por los mitos olvidados, civilizaciones perdidas, lugares sagrados y misterios arqueológicos más asombrosos del planeta.`,
+        coverUrl: '/covers/grandes-misterios-arqueologia.jpg',
         coverQuery: '',
       },
     ];
