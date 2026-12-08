@@ -89,14 +89,14 @@ function getRecommendations(lastBook: Book): Recommendation[] {
         title: 'Crimen y castigo',
         author: 'Fiódor Dostoyevski',
         reason: 'La gran obra maestra de Dostoyevski en las calles y canales de San Petersburgo: un viaje incomparable al abismo moral, la culpa y la redención tras las obras de juventud.',
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788420674209-L.jpg',
+        coverUrl: '/covers/crimen-y-castigo.jpg',
         coverQuery: '',
       },
       {
         title: 'Primer amor',
         author: 'Iván Turguénev',
         reason: 'Una joya lírica de la literatura rusa del siglo XIX sobre el despertar sentimental de un adolescente en una finca veraniega, directamente hermanada en tono y sensibilidad con El pequeño héroe y Noches blancas.',
-        coverUrl: 'https://covers.openlibrary.org/b/isbn/9788420651149-L.jpg',
+        coverUrl: '/covers/primer-amor.jpg',
         coverQuery: '',
       },
       {
