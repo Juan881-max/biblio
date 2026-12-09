@@ -763,6 +763,25 @@ La feroz lucha conta los herejes, que dificil de comprender hoy, cuantas muertes
     rating: 5,
     userId: 'gaudiosomarcojuan@gmail.com',
     createdAt: Timestamp.fromDate(new Date('2025-09-12T12:00:00Z'))
+  },
+  {
+    id: 'la-conjura-de-los-necios-john-kennedy-toole',
+    title: 'La conjura de los necios',
+    author: 'John Kennedy Toole',
+    coverUrl: '/covers/la-conjura-de-los-necios.png',
+    summary: `La conjura de los necios es una novela satírica protagonizada por Ignatius J. Reilly, un personaje excéntrico, culto, perezoso y profundamente crítico con la sociedad moderna. Ambientada en Nueva Orleans, la historia sigue sus disparatadas aventuras mientras intenta evitar trabajar y culpa al mundo de todos sus problemas. Con un humor inteligente y absurdo, John Kennedy Toole retrata una galería de personajes inolvidables y una sociedad llena de contradicciones. Considerada una obra de culto, combina comedia, crítica social y situaciones desternillantes.`,
+    review: `Llevo ya 180 hojas, y todavia no tengo una opinion clara al respecto de este libro. No se si es una obra maestra, o una bazofia. 
+
+Claramente es un libro diferente a los demas, un libro extraño, con extraños personajes, un protagonista gordo, egoista, egocentrico, vago ... que decir.
+
+Disparatados dialogos, y situaciones subrealistas me mantienen con una sonrisa, nada de carcajadas por el momento. Hay que seguir leyendo.
+
+Le dieron un premio Pulitzer, algo tendra, ademas que que el autor se suicido joven, y fue su madre quien insistio de editorial en editorial hasta que consiguio que se publicase. 
+
+Libro termindo, un extraño libro sin duda. No es un libro que yo recomendaria.`,
+    rating: 3,
+    userId: 'gaudiosomarcojuan@gmail.com',
+    createdAt: Timestamp.fromDate(new Date('2025-09-01T12:00:00Z'))
   }
 ];
 

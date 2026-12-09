@@ -331,6 +331,15 @@ const CUSTOM_AUTHORS: Record<string, Partial<AuthorInfo>> = {
     ],
     birth_date: '1890',
     death_date: '1976',
+  },
+  'John Kennedy Toole': {
+    bio: 'John Kennedy Toole (Nueva Orleans, Luisiana, 1937 - Biloxi, Misisipi, 1969) fue un escritor estadounidense célebre póstumamente por su obra maestra satírica "La conjura de los necios", galardonada con el Premio Pulitzer de Ficción en 1981.\n\n📚 Biografía y obra\n\n- Graduado en Literatura Inglesa en la Universidad Tulane y máster en la Universidad de Columbia, impartió clases universitarias y sirvió en el Ejército de Estados Unidos en Puerto Rico, etapa durante la cual escribió el grueso de La conjura de los necios.\n- Tras varios rechazos editoriales y sumido en una profunda depresión, Toole se quitó la vida en 1969 a los 31 años sin llegar a ver publicada su novela.\n- Gracias a la tenacidad inquebrantable de su madre, Thelma Ducoing Toole, quien convenció al escritor Walker Percy de leer el manuscrito, el libro vio la luz en 1980 y se convirtió en un fenómeno literario mundial.\n- Su otra novela juvenil, La biblia de neón (escrita a los 16 años), también fue publicada póstumamente en 1989.\n\n👉 En resumen: Una de las historias más conmovedoras de la literatura estadounidense del siglo XX, creador de uno de los antihéroes satíricos más excéntricos e inolvidables: Ignatius J. Reilly.',
+    top_works: [
+      'La conjura de los necios',
+      'La biblia de neón'
+    ],
+    birth_date: '1937',
+    death_date: '1969',
   }
 };
 

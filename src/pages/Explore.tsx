@@ -727,6 +727,36 @@ function getRecommendations(lastBook: Book): Recommendation[] {
     ];
   }
 
+  // John Kennedy Toole / La conjura de los necios / Satire & Absurdist Cult Classics
+  if (
+    authorLower.includes('toole') ||
+    titleLower.includes('conjura de los necios')
+  ) {
+    return [
+      {
+        title: 'Wilt',
+        author: 'Tom Sharpe',
+        reason: `Una sátira desternillante y absurda sobre la frustración cotidiana, los malentendidos disparatados y los antihéroes atrapados en una sociedad tan ridícula como implacable.`,
+        coverUrl: '/covers/wilt.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'Trampa-22',
+        author: 'Joseph Heller',
+        reason: `Obra de culto del humor negro y el absurdo burocrático: diálogos delirantes, personajes excéntricos y una feroz crítica social que dialoga con la ironía de Toole.`,
+        coverUrl: '/covers/trampa-22.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'Matadero cinco',
+        author: 'Kurt Vonnegut',
+        reason: `Un clásico irreverente e inclasificable que combina ironía mordaz, surrealismo y desencanto frente al absurdo del mundo moderno.`,
+        coverUrl: '/covers/matadero-cinco.jpg',
+        coverQuery: '',
+      },
+    ];
+  }
+
   // Javier Reverte / Dios, el diablo y la aventura / Travel & Adventure Literature
   if (
     authorLower.includes('javier reverte') ||
