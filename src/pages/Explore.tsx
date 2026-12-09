@@ -500,24 +500,24 @@ function getRecommendations(lastBook: Book): Recommendation[] {
   ) {
     return [
       {
-        title: 'El escalón 33',
-        author: 'Luis Zueco',
-        reason: `Comparte con Peón de rey la fascinación por los secretos arquitectónicos medievales, las marcas de cantero y una investigación histórica llena de misterios a través de castillos y fortalezas de España.`,
-        coverUrl: '/covers/el-escalon-33.png',
+        title: 'El nombre de la rosa',
+        author: 'Umberto Eco',
+        reason: `Es probablemente la recomendación más cercana. Un fraile investiga una serie de crímenes en una abadía medieval. Mezcla misterio, filosofía, religión y suspense de forma magistral.`,
+        coverUrl: '/covers/el-nombre-de-la-rosa.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'Los pilares de la Tierra',
+        author: 'Ken Follett',
+        reason: `Más centrada en la construcción de una catedral y en las luchas de poder de la Inglaterra medieval, pero con el mismo gusto por la recreación histórica, las conspiraciones y los personajes memorables.`,
+        coverUrl: '/covers/los-pilares-de-la-tierra.jpg',
         coverQuery: '',
       },
       {
         title: 'La catedral del mar',
         author: 'Ildefonso Falcones',
-        reason: `Una monumental recreación de la España medieval centrada en la construcción de una gran iglesia gótica, los gremios de canteros, las intrigas de poder y la vida cotidiana de la época.`,
+        reason: `Ambientada en la Barcelona del siglo XIV. Combina aventuras, conflictos sociales, religión, justicia y una extraordinaria recreación de la vida medieval española.`,
         coverUrl: '/covers/la-catedral-del-mar.jpg',
-        coverQuery: '',
-      },
-      {
-        title: 'El puente de Alcántara',
-        author: 'Frank Baer',
-        reason: `Un apasionante fresco histórico de la Península Ibérica medieval que, al igual que Peón de rey, retrata con enorme detalle la convivencia y los conflictos entre cristianos, judíos y musulmanes.`,
-        coverUrl: '/covers/el-puente-de-alcantara.png',
         coverQuery: '',
       },
     ];
