@@ -660,9 +660,43 @@ function getRecommendations(lastBook: Book): Recommendation[] {
     ];
   }
 
+  // Arturo Pérez-Reverte / El caballero del jubón amarillo / Alatriste & Golden Age Capa y Espada
+  if (
+    authorLower.includes('pérez-reverte') ||
+    authorLower.includes('perez-reverte') ||
+    authorLower.includes('perez reverte') ||
+    titleLower.includes('jubón amarillo') ||
+    titleLower.includes('jubon amarillo') ||
+    titleLower.includes('alatriste')
+  ) {
+    return [
+      {
+        title: 'El maestro de esgrima',
+        author: 'Arturo Pérez-Reverte',
+        reason: `Del mismo autor, ambientada en el Madrid de conspiraciones políticas, duelos de honor y secretos mortales, con la elegancia narrativa, el rigor histórico y la tensión constante de la saga de Alatriste.`,
+        coverUrl: '/covers/el-maestro-de-esgrima.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'Los tres mosqueteros',
+        author: 'Alexandre Dumas',
+        reason: `El clásico inmortal de capa y espada del siglo XVII que inspiró a Pérez-Reverte: duelos al amanecer, lealtad entre camaradas, intrigas palaciegas y conspiraciones contra la Corona.`,
+        coverUrl: '/covers/los-tres-mosqueteros.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'El conde de Montecristo',
+        author: 'Alexandre Dumas',
+        reason: `Una monumental historia de traición, injusticia, secretos de poder y venganza meticulosamente urdida que comparte el aliento clásico de aventura y la crítica a las élites corruptas.`,
+        coverUrl: '/covers/el-conde-de-montecristo.jpg',
+        coverQuery: '',
+      },
+    ];
+  }
+
   // Javier Reverte / Dios, el diablo y la aventura / Travel & Adventure Literature
   if (
-    authorLower.includes('reverte') ||
+    authorLower.includes('javier reverte') ||
     titleLower.includes('dios, el diablo') ||
     titleLower.includes('diablo y la aventura')
   ) {

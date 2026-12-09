@@ -306,6 +306,18 @@ const CUSTOM_AUTHORS: Record<string, Partial<AuthorInfo>> = {
       'El muro de la memoria'
     ],
     birth_date: '1973',
+  },
+  'Arturo Pérez-Reverte': {
+    bio: 'Arturo Pérez-Reverte Gutiérrez (Cartagena, 1951) es uno de los escritores españoles contemporáneos más leídos e influyentes, miembro de la Real Academia Española desde 2003 y antiguo reportero de guerra durante más de veinte años.\n\n📚 Biografía y obra\n\n- Licenciado en Ciencias Políticas y Periodismo, cubrió entre 1973 y 1994 conflictos internacionales en Chipre, Líbano, El Salvador, Nicaragua, el Golfo Pérsico y la antigua Yugoslavia, experiencia que marcó profundamente su mirada desencantada y lúcida sobre la condición humana y el poder.\n- Alcanzó un éxito literario arrollador con novelas de intriga histórica y cultural como El húsar (1986), El maestro de esgrima (1988), La tabla de Flandes (1990), El club Dumas (1993) y La Reina del Sur (2002).\n- En 1996 inició la célebre saga de Las aventuras del capitán Alatriste —El capitán Alatriste, Limpieza de sangre, El sol de Breda, El oro del rey, El caballero del jubón amarillo, Corsarios de Levante y El puente de los asesinos—, recreando con rigor léxico e histórico la España del Siglo de Oro, las intrigas de la corte de Felipe IV y la decadencia del Imperio.\n- Su prosa combina el pulso de la novela clásica de capa y espada con una profunda reflexión sobre el honor, la corrupción del poder y las luces y sombras de la historia de España.\n\n👉 En resumen: Maestro indiscutible de la novela histórica y de aventuras en lengua española, capaz de revivir el Siglo de Oro con una riqueza verbal extraordinaria y una tensión narrativa adictiva.',
+    top_works: [
+      'El capitán Alatriste',
+      'El caballero del jubón amarillo',
+      'El maestro de esgrima',
+      'El club Dumas',
+      'La tabla de Flandes',
+      'La Reina del Sur'
+    ],
+    birth_date: '1951',
   }
 };
 

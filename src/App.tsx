@@ -707,6 +707,26 @@ En suma, una espléndida novela que se debe leer despacio, que te obliga a pensa
     rating: 5,
     userId: 'gaudiosomarcojuan@gmail.com',
     createdAt: Timestamp.fromDate(new Date('2025-12-29T12:00:00Z'))
+  },
+  {
+    id: 'el-caballero-del-jubon-amarillo-arturo-perez-reverte',
+    title: 'El caballero del jubón amarillo',
+    author: 'Arturo Pérez-Reverte',
+    coverUrl: '/covers/el-caballero-del-jubon-amarillo.png',
+    readDate: '2025-09-22',
+    summary: `El caballero del jubón amarillo es la quinta entrega de la serie de Las aventuras del capitán Alatriste. En esta ocasión, Diego Alatriste y su joven escudero Íñigo Balboa se ven envueltos en intrigas cortesanas, duelos y conspiraciones en el Madrid del siglo XVII. La trama gira en torno a un misterioso caballero vestido con un jubón amarillo y a los peligros que amenazan a personajes cercanos a Alatriste. Con su habitual mezcla de acción, honor y recreación histórica, Pérez-Reverte retrata una España brillante en apariencia, pero llena de corrupción y rivalidades.`,
+    review: `Una nueva aventura donde nuestros herores desbaratan un magnicidio. Intentan atentar contra nuestro rey Felipe IV, oscuros poderes en la sombra.
+
+Iñigo atrapado en las redes del amor, Don Francisco medrando en la corte, Guadalmedina grande de España de intriga en intriga y nuestro heroe el Capitan Alatriste, a punto de morir ... pero hay que leerlo.
+
+Un texto sumamente complejo, con expresiones y palabras, muchas de ellas desconocidas al menos para mi. Tension constante en el relato, hacen que el libro se lea tan facilmente que se hace corto, como todos los de esta saga.
+
+La Inquisicion y el clero, que tanto daño han hecho, y que probablemente siguen haciendo, junto con toda la corte de nuestros Reyes, avidos de dinero y placeres mientras el oro de Indias volaba hacia cualquier lugar menos se aprovechado en esta España que en aquellos tienpos no veia el sol ponerse.
+
+En cierta forma, todo sigue casi igual, los unos medrando a costa del salario del vulgo. Y nosostros luchando por sobrevivir, estamos algo mejor, pero pdriamos estar mejor con algo mas de sentido comun y honradez.`,
+    rating: 5,
+    userId: 'gaudiosomarcojuan@gmail.com',
+    createdAt: Timestamp.fromDate(new Date('2025-09-22T12:00:00Z'))
   }
 ];
 
