@@ -318,6 +318,19 @@ const CUSTOM_AUTHORS: Record<string, Partial<AuthorInfo>> = {
       'La Reina del Sur'
     ],
     birth_date: '1951',
+  },
+  'Agatha Christie': {
+    bio: 'Agatha Mary Clarissa Miller, mundialmente conocida como Agatha Christie (Torquay, Devon, 1890 - Wallingford, Oxfordshire, 1976), fue una escritora y dramaturga británica, reconocida como la «Reina del Crimen» y la novelista de misterio más vendida de la historia.\n\n📚 Biografía y obra\n\n- Durante la Primera Guerra Mundial trabajó como voluntaria en un hospital y posteriormente en una botica, donde adquirió un profundo conocimiento de los venenos que emplearía con maestría en sus novelas policíacas.\n- Publicó más de sesenta novelas de misterio y dio vida a dos de los detectives más célebres de la literatura universal: el meticuloso investigador belga Hércules Poirot (El asesinato de Roger Ackroyd, Asesinato en el Orient Express, Muerte en el Nilo) y la perspicaz anciana de St. Mary Mead, Miss Jane Marple, presentada en Muerte en la vicaría (1930).\n- Su estilo destaca por el ingenio de las tramas de enigma en entornos cerrados —casas señoriales, vicarías rurales, trenes o barcos—, el retrato irónico de la sociedad inglesa y su aguda comprensión de la psicología humana.\n- También escribió la obra teatral La ratonera (The Mousetrap), la representación ininterrumpida más longeva de la historia del teatro, y recibió en 1971 el título de Dama Comandante del Imperio Británico.\n\n👉 En resumen: Una leyenda indiscutible de la novela policíaca clásica cuyas historias siguen cautivando por su elegancia, atmósfera inglesa y giros finales inolvidables.',
+    top_works: [
+      'Muerte en la vicaría',
+      'Asesinato en el Orient Express',
+      'Diez negritos (Y no quedó ninguno)',
+      'El asesinato de Roger Ackroyd',
+      'Un cadáver en la biblioteca',
+      'Muerte en el Nilo'
+    ],
+    birth_date: '1890',
+    death_date: '1976',
   }
 };
 

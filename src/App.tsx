@@ -727,6 +727,24 @@ En cierta forma, todo sigue casi igual, los unos medrando a costa del salario de
     rating: 5,
     userId: 'gaudiosomarcojuan@gmail.com',
     createdAt: Timestamp.fromDate(new Date('2025-09-22T12:00:00Z'))
+  },
+  {
+    id: 'muerte-en-la-vicaria-agatha-christie',
+    title: 'Muerte en la vicaría',
+    author: 'Agatha Christie',
+    coverUrl: '/covers/muerte-en-la-vicaria.png',
+    readDate: '2025-09-10',
+    summary: `Muerte en la vicaría es una de las novelas protagonizadas por Miss Marple, la perspicaz anciana detective creada por Agatha Christie. La historia comienza cuando un hombre muy impopular del pueblo aparece asesinado en la vicaría de St. Mary Mead. Aunque hay numerosos sospechosos con motivos para cometer el crimen, la policía tiene dificultades para resolver el caso. Con su aguda observación de la naturaleza humana, Miss Marple irá desentrañando las mentiras y secretos ocultos tras la tranquila apariencia del pequeño pueblo.`,
+    review: `¿Que decir?. Como siempre te sumerges en ese ambiente de la Inglaterra rural de principiosdel siglo XX. La descripcion de los personajes y la trama, no escesivamente compleja, te introduce en un asesinato, con multiples posibles culpables.
+
+La trama situado en un pequeño pueblo, donde vive la anciana Miss Maple, te hace imaginar, grandes mansiones, pequeñas calles empedradas, y esa verde vegetacion propia de la region.
+
+Señoras que gustan de saberlo todo, y de curiosear. El parroco y su joven esposa. El millonario, su hija, el joven pintor ....
+
+Libros que no pasan de moda, y te sumergen en un mundo, de luz y brumas, de grandes casas y tupidos bosques, hermosos jardines y ... la condicion humana, como diria la anciana Miss Marple`,
+    rating: 4,
+    userId: 'gaudiosomarcojuan@gmail.com',
+    createdAt: Timestamp.fromDate(new Date('2025-09-10T12:00:00Z'))
   }
 ];
 

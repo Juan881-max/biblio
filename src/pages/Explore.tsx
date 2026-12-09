@@ -694,6 +694,39 @@ function getRecommendations(lastBook: Book): Recommendation[] {
     ];
   }
 
+  // Agatha Christie / Muerte en la vicaría / Miss Marple & Classic British Mystery
+  if (
+    authorLower.includes('agatha') ||
+    authorLower.includes('christie') ||
+    titleLower.includes('vicaría') ||
+    titleLower.includes('vicaria') ||
+    titleLower.includes('marple')
+  ) {
+    return [
+      {
+        title: 'Un cadáver en la biblioteca',
+        author: 'Agatha Christie',
+        reason: `Otra inolvidable investigación de Miss Marple en un tranquilo pueblo inglés: mansiones rurales, múltiples sospechosos con secretos ocultos y el mismo encanto clásico de St. Mary Mead.`,
+        coverUrl: '/covers/un-cadaver-en-la-biblioteca.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'El asesinato de Roger Ackroyd',
+        author: 'Agatha Christie',
+        reason: `Ambientada también en una pequeña aldea de la campiña inglesa llena de habladurías y apariencias, contiene uno de los enigmas y giros finales más célebres de toda la historia del género policiaco.`,
+        coverUrl: '/covers/el-asesinato-de-roger-ackroyd.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'Asesinato en el Orient Express',
+        author: 'Agatha Christie',
+        reason: `La obra cumbre del misterio con múltiples sospechosos encerrados bajo un mismo techo, perfecta para seguir disfrutando de la agudeza psicológica y la elegancia narrativa de Agatha Christie.`,
+        coverUrl: '/covers/asesinato-en-el-orient-express.jpg',
+        coverQuery: '',
+      },
+    ];
+  }
+
   // Javier Reverte / Dios, el diablo y la aventura / Travel & Adventure Literature
   if (
     authorLower.includes('javier reverte') ||
