@@ -745,6 +745,24 @@ Libros que no pasan de moda, y te sumergen en un mundo, de luz y brumas, de gran
     rating: 4,
     userId: 'gaudiosomarcojuan@gmail.com',
     createdAt: Timestamp.fromDate(new Date('2025-09-10T12:00:00Z'))
+  },
+  {
+    id: 'el-sol-de-breda-arturo-perez-reverte',
+    title: 'El sol de Breda',
+    author: 'Arturo Pérez-Reverte',
+    coverUrl: '/covers/el-sol-de-breda.png',
+    readDate: '2025-09-12',
+    summary: `El sol de Breda es la tercera novela de la serie Las aventuras del capitán Alatriste. En ella, Íñigo Balboa acompaña a Diego Alatriste a los Países Bajos, donde los Tercios españoles participan en el asedio de la ciudad de Breda. La novela combina acción, camaradería y las duras condiciones de la guerra, mostrando tanto el valor como las miserias de los soldados. Pérez-Reverte recrea magistralmente uno de los episodios más célebres de la historia militar española, inmortalizado por Velázquez en La rendición de Breda.`,
+    review: `En esta novela se narra la lucha de los famosos tercios españoles en tierras holandesas, las privaciones, miserias, el denuedo, el honor y la gloria que esperan obtener, los valentes soldados de los Tercios.
+
+El Capitan Alatriste junto a sus leales camaradas e Iñigo, el joven que lleva su mochila, y ayuda en lo necesario, malviven, luchan y maldicen en aquellas tierras humedas, brumosas y terribles.
+
+Las descripciones son magnificas, la aparicion de personajes historicos somo: Velazquez, Lope, Quevedo y algunos de los Capitanes de los Tercios te sumergen en el libro, y te llevan a principios del siglo XVl. La gran España de aquellos tiempos y el principio de la decadencia del Imperio Español. 
+
+La feroz lucha conta los herejes, que dificil de comprender hoy, cuantas muertes dejo, cuantos heroes, cuantos retratos, en fin ... historia de españa contada por uno de los grandes!!`,
+    rating: 5,
+    userId: 'gaudiosomarcojuan@gmail.com',
+    createdAt: Timestamp.fromDate(new Date('2025-09-12T12:00:00Z'))
   }
 ];
 
