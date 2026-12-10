@@ -783,6 +783,24 @@ Libro termindo, un extraño libro sin duda. No es un libro que yo recomendaria.`
     rating: 3,
     userId: 'gaudiosomarcojuan@gmail.com',
     createdAt: Timestamp.fromDate(new Date('2025-12-05T12:00:00Z'))
+  },
+  {
+    id: 'el-oro-del-rey-arturo-perez-reverte',
+    title: 'El oro del rey',
+    author: 'Arturo Pérez-Reverte',
+    coverUrl: '/covers/el-oro-del-rey.png',
+    readDate: '2025-09-13',
+    summary: `Diego Alatriste e Íñigo Balboa participan en una peligrosa misión relacionada con la llegada a Sevilla de una valiosa carga de oro procedente de América. Entre espías, conspiraciones, emboscadas y luchas de poder, los protagonistas se ven envueltos en una intriga donde la codicia y la corrupción amenazan el destino de la Corona. Con gran ritmo narrativo, Pérez-Reverte retrata el esplendor y las sombras de la España del Siglo de Oro.`,
+    review: `Nuestros heroes vuelven de Breda, y una nueva aventura se cierne sobre ellos.
+
+Deben asaltar un barco con un gran cargamento de oro, para ello reclutan a la flor y nata de Sevilla.
+
+Genial la descripcion de los bajos fondos de esa Sevilla de principios del sigo XVl, eel famoso patio de los Naranjos donde se refugiaban todos aquellos perseguidos por la ley. El duelo de un famoso bravo en la carcel se Sevilla, donde Alatriste recluta a algunos de los mas valientes.
+
+Todo ello aderezado por la visita del Rey a la ciudad, quiza la mas importante de la epoca, y los tejemanejes de los principales en esa corrupta España. Todo se compra, todo se vende, la gente gusta de conseguir privilegios para no trabajar, pues esta mal visto, el oro y la plata de Indias corren a raudales, pero poco se aprovecha. El oro vuela para pagar los costesde la guerra para manatener la verdadera religion, vuela a bancos genoveses, se queda entre aduanas, y muchos hacen fortuna. Mientras tanto el pueblo malvive.`,
+    rating: 5,
+    userId: 'gaudiosomarcojuan@gmail.com',
+    createdAt: Timestamp.fromDate(new Date('2025-09-13T12:00:00Z'))
   }
 ];
 
