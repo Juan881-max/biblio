@@ -801,6 +801,22 @@ Todo ello aderezado por la visita del Rey a la ciudad, quiza la mas importante d
     rating: 5,
     userId: 'gaudiosomarcojuan@gmail.com',
     createdAt: Timestamp.fromDate(new Date('2025-09-13T12:00:00Z'))
+  },
+  {
+    id: 'el-principe-de-la-niebla-carlos-ruiz-zafon',
+    title: 'El príncipe de la niebla',
+    author: 'Carlos Ruiz Zafón',
+    coverUrl: '/covers/el-principe-de-la-niebla.png',
+    readDate: '2026-08-31',
+    summary: `La historia sigue a Max, un adolescente que se muda con su familia a un pueblo costero durante la Segunda Guerra Mundial y descubre que su nueva casa está ligada a un oscuro secreto del pasado. Allí conoce la leyenda del Príncipe de la Niebla, una inquietante figura capaz de conceder deseos a cambio de un alto precio. Con una atmósfera llena de suspense y elementos sobrenaturales, la novela combina amistad, amor y terror de forma muy accesible y envolvente.`,
+    review: `Primer libro que escribio Zafon, que presento a un concurso de literatura para jovenes y gano.
+
+La trama transcurre en una casa en la playa donde una familia va a vivir, y comienan a pasar cosas extrañas. Los protagonistas son tres jovenes atrapados en una trama contra el Principe de la Niebla, un ser malvado que ofrece tratos, te ofrece lo que quieres pero a cambio quiere algo, y siempre cobra su deuda.
+
+Un libro imaginativo, con una prosa facil. Para adolescentes, no es un libro para leer una segunda vez.`,
+    rating: 2,
+    userId: 'gaudiosomarcojuan@gmail.com',
+    createdAt: Timestamp.fromDate(new Date('2026-08-31T12:00:00Z'))
   }
 ];
 

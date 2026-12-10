@@ -340,6 +340,19 @@ const CUSTOM_AUTHORS: Record<string, Partial<AuthorInfo>> = {
     ],
     birth_date: '1937',
     death_date: '1969',
+  },
+  'Carlos Ruiz Zafón': {
+    bio: 'Carlos Ruiz Zafón (Barcelona, 1964 - Los Ángeles, 2020) fue uno de los escritores españoles contemporáneos de mayor éxito internacional, autor de la célebre tetralogía de El Cementerio de los Libros Olvidados.\n\n📚 Biografía y obra\n\n- Tras trabajar en el ámbito de la publicidad en Barcelona, debutó en 1993 con la novela juvenil de misterio y fantasía El príncipe de la niebla, galardonada con el Premio Edebé de Literatura Juvenil e inicio de la Trilogía de la Niebla (junto a El palacio de la medianoche y Las luces de septiembre), seguida por Marina (1999).\n- En 2001 alcanzó consagración mundial absoluta con La sombra del viento, fenómeno literario traducido a más de cincuenta idiomas con decenas de millones de lectores en todo el mundo, continuado en El juego del ángel, El prisionero del cielo y El laberinto de los espíritus.\n- Su narrativa se caracteriza por atmósferas envolventes y góticas, secretos familiares, pactos oscuros y un profundo amor por los libros y la ciudad de Barcelona.\n\n👉 En resumen: Uno de los grandes narradores españoles de la época reciente, cuya evolución fue desde la fantasía juvenil de El príncipe de la niebla hasta la gran novela gótica y literaria de La sombra del viento.',
+    top_works: [
+      'La sombra del viento',
+      'El juego del ángel',
+      'Marina',
+      'El príncipe de la niebla',
+      'El prisionero del cielo',
+      'El laberinto de los espíritus'
+    ],
+    birth_date: '1964',
+    death_date: '2020',
   }
 };
 

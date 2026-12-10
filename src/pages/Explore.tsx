@@ -757,6 +757,38 @@ function getRecommendations(lastBook: Book): Recommendation[] {
     ];
   }
 
+  // Carlos Ruiz Zafón / El príncipe de la niebla / Gothic Mystery & Dark Bargains
+  if (
+    authorLower.includes('zafón') ||
+    authorLower.includes('zafon') ||
+    titleLower.includes('príncipe de la niebla') ||
+    titleLower.includes('principe de la niebla')
+  ) {
+    return [
+      {
+        title: 'La sombra del viento',
+        author: 'Carlos Ruiz Zafón',
+        reason: `La obra cumbre del propio Zafón ya en clave adulta: una Barcelona gótica llena de secretos, libros malditos y misterio literario mucho más maduro e inolvidable.`,
+        coverUrl: '/covers/la-sombra-del-viento.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'El océano al final del camino',
+        author: 'Neil Gaiman',
+        reason: `Fábula oscura y evocadora sobre la infancia, criaturas antiguas y pactos peligrosos en un entorno rural lleno de niebla y misterio, pero escrita con una hondura literaria para lectores adultos.`,
+        coverUrl: '/covers/el-oceano-al-final-del-camino.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'Marina',
+        author: 'Carlos Ruiz Zafón',
+        reason: `Considerada por el propio autor su novela puente hacia su etapa adulta: combina la atmósfera inquietante y de suspense de El príncipe de la niebla con mayor carga emocional.`,
+        coverUrl: '/covers/marina.jpg',
+        coverQuery: '',
+      },
+    ];
+  }
+
   // Javier Reverte / Dios, el diablo y la aventura / Travel & Adventure Literature
   if (
     authorLower.includes('javier reverte') ||

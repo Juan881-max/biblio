@@ -362,7 +362,7 @@ export default function Home({ books, onAddBook, user }: HomeProps) {
           >
             Todos ({books.length})
           </button>
-          {[5, 4, 3].map((r) => {
+          {[5, 4, 3, 2, 1].filter(r => r >= 3 || books.some(b => b.rating === r)).map((r) => {
             const count = books.filter(b => b.rating === r).length;
             return (
               <button
