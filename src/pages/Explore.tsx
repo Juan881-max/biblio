@@ -789,6 +789,37 @@ function getRecommendations(lastBook: Book): Recommendation[] {
     ];
   }
 
+  // Antón Chéjov / La dama del perrito / Psychological Realism & Short Fiction
+  if (
+    authorLower.includes('chéjov') ||
+    authorLower.includes('chejov') ||
+    titleLower.includes('dama del perrito')
+  ) {
+    return [
+      {
+        title: 'Ana Karenina',
+        author: 'Lev Tolstói',
+        reason: `El gran monumento de la literatura rusa de finales del XIX sobre el amor prohibido, la hipocresía social y la fractura entre la vida íntima verdadera y las apariencias.`,
+        coverUrl: '/covers/ana-karenina.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'De qué hablamos cuando hablamos de amor',
+        author: 'Raymond Carver',
+        reason: `Considerado el gran heredero contemporáneo de Chéjov: relatos breves y contenidos donde lo esencial queda sugerido bajo conversaciones aparentemente cotidianas.`,
+        coverUrl: '/covers/de-que-hablamos-cuando-hablamos-de-amor.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'Primer amor',
+        author: 'Iván Turguénev',
+        reason: `Una joya breve de la narrativa rusa decimonónica que comparte la sutileza emocional, la melancolía y la mirada lúcida hacia el despertar del sentimiento amoroso.`,
+        coverUrl: '/covers/primer-amor.jpg',
+        coverQuery: '',
+      },
+    ];
+  }
+
   // Javier Reverte / Dios, el diablo y la aventura / Travel & Adventure Literature
   if (
     authorLower.includes('javier reverte') ||

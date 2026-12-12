@@ -817,6 +817,30 @@ Un libro imaginativo, con una prosa facil. Para adolescentes, no es un libro par
     rating: 2,
     userId: 'gaudiosomarcojuan@gmail.com',
     createdAt: Timestamp.fromDate(new Date('2026-08-31T12:00:00Z'))
+  },
+  {
+    id: 'la-dama-del-perrito-y-otros-cuentos-anton-chejov',
+    title: 'La dama del perrito y otros cuentos',
+    author: 'Antón Chéjov',
+    coverUrl: '/covers/la-dama-del-perrito.png',
+    readDate: '2026-12-10',
+    summary: `Narra el encuentro entre Dmitri Gúrov, un hombre casado que pasa unas vacaciones en Yalta, y Anna Serguéievna, una joven también casada que pasea acompañada de un pequeño perro. Lo que comienza como una aventura pasajera acaba transformándose en un sentimiento mucho más profundo e inesperado. Con gran sensibilidad y sutileza, Chéjov explora temas como el amor, la soledad, las apariencias y la dificultad de encontrar la felicidad auténtica.`,
+    review: `Son famosos los cuentos de Chejov y han servido de inspiracion a escritores de todo tiempo, en este volumen hay una coleccion de ellos empezando por La dama del perrito.
+
+Aun sabiendo que nada facil hay trantandose de estos autores (clasicos, rusos, complejos al fin...) en esta primera lectura, me he quedado frio. Como que donde esta lo bueno? Porque? Porque estos cuentos son obras maestras? Porque La dama del perrito es uno de los mejores cuentos jamas escritos y ha servido de base e inspiracion para otros?
+
+Para resolver este misterio, hago unas consultas a Claude, y me pone en antecedentes.
+Mira para esto es util Claude, te pone en contexto, te orienta ...
+
+Chejóv era medico y luego escritor. Chejov te expone los hechos, los muestra, sin pronunciarse ... y deja que tu saques tus propias conclusiones.
+La dama del perrito trata de un hombre en la madurez de su vida, casado y decidido a cortejar a una joven desconocida... Hasta aqui todo normal.
+Cuando ella vuelve a su cuidad de residencia, el espera paciente que su recuerdo desaparezca pero el recuerdo y el anhelo sigue ahi, asi que va a visitarla a su ciudad. Se ven, estan enamorados, y partir de ahi estando los dos casados buscan escusar para volver a verse,en laciudad que sea, donde sea.
+El final ... lo dificil no ha hecho mas que empezar.
+
+Por supuesto, todo esto da que pensar, esta la infidelidad y recordemos que estamos al final del siglo XIX, esta el amor, esta la idea muy interesante como dice Gurov(el protagonista junto con la joven) de que su vida real es la que tiene junto a su amada, los momentos que estan juntos, que lo demas es una tapadera, una vida ficticia, su trabajo en el campo, sus hijos, su mujer, sus amigos`,
+    rating: 4,
+    userId: 'gaudiosomarcojuan@gmail.com',
+    createdAt: Timestamp.fromDate(new Date('2026-12-10T12:00:00Z'))
   }
 ];
 

@@ -353,6 +353,19 @@ const CUSTOM_AUTHORS: Record<string, Partial<AuthorInfo>> = {
     ],
     birth_date: '1964',
     death_date: '2020',
+  },
+  'Antón Chéjov': {
+    bio: 'Antón Pávlovich Chéjov (Taganrog, 1860 - Badenweiler, Alemania, 1904) fue un médico, escritor y dramaturgo ruso, universalmente reconocido como uno de los mayores maestros del cuento moderno y renovador absoluto del teatro contemporáneo.\n\n📚 Biografía y obra\n\n- Estudió Medicina en la Universidad de Moscú mientras publicaba relatos breves humorísticos en revistas para sostener a su familia, ejerciendo como médico rural y afirmando célebremente: «La medicina es mi esposa legítima y la literatura mi amante».\n- Su mirada clínica y objetiva revolucionó el relato corto: en lugar de moralizar o cerrar tramas con grandes golpes de efecto, expone con delicadeza los gestos cotidianos, los silencios y las contradicciones humanas para que el lector saque sus propias conclusiones.\n- Entre sus relatos inmortales destacan La dama del perrito (1899), El pabellón n.º 6, La tristeza, Mi vida y El monje negro, además de obras teatrales cumbres como La gaviota, Tío Vania, Las tres hermanas y El jardín de los cerezos.\n\n👉 En resumen: El padre indiscutible del relato moderno por su contención, humanidad y lucidez psicológica, admirado e imitado por generaciones de narradores posteriores desde Katherine Mansfield hasta Raymond Carver.',
+    top_works: [
+      'La dama del perrito y otros cuentos',
+      'El pabellón n.º 6',
+      'Tío Vania',
+      'La gaviota',
+      'El jardín de los cerezos',
+      'Las tres hermanas'
+    ],
+    birth_date: '1860',
+    death_date: '1904',
   }
 };
 
