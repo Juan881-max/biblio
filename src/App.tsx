@@ -841,6 +841,31 @@ Por supuesto, todo esto da que pensar, esta la infidelidad y recordemos que esta
     rating: 4,
     userId: 'gaudiosomarcojuan@gmail.com',
     createdAt: Timestamp.fromDate(new Date('2026-12-10T12:00:00Z'))
+  },
+  {
+    id: 'las-mil-y-una-noches-anonimo',
+    title: 'Las mil y una noches',
+    author: 'Anónimo',
+    coverUrl: '/covers/las-mil-y-una-noches.png',
+    readDate: '2026-12-26',
+    summary: `Un día de calor, Simbad el cargador, un hombre pobre, se queja de su suerte a la puerta de un palacio. Dentro vive Simbad el marino, que lo invita a pasar y le cuenta, a lo largo de siete días, cómo llegó a ser rico. En sus siete viajes se encuentra con una isla que resulta ser una ballena, el gigantesco ave Roc, un valle de diamantes, gigantes, caníbales y hasta hombres con alas. En todos está a punto de perder la vida, pero su ingenio y la suerte lo devuelven siempre a Bagdad. Una historia simpática, de toda la vida, que hay que leer.`,
+    review: `La historia de Simbad el marino comienza con otro Simbad, Simbad el cargador, que lleva una vida pobre. Toda su existencia consiste en cargar bultos y llevarlos a casa de la gente, cobrando un salario por ello.
+
+Un día de calor se sienta en el portal de un palacio, de una casa grande, y se queja en voz alta de lo mala que es su vida en comparación, quizás, con la del dueño de esa casa. Parece ser que le oyen desde dentro, y dentro vive Simbad el marino. Entonces, a lo largo de 7 días, este le cuenta a Simbad el cargador las aventuras que ha tenido y por qué motivo es ahora un personaje rico. Le cuenta sus 7 viajes.
+
+- **Primer viaje.** Topan con una isla que finalmente es una ballena. Pasa un montón de vicisitudes hasta que logra llegar a su tierra.
+- **Segundo viaje.** Nuevamente sale a comerciar, pero el barco naufraga y terminan en una isla donde hay un ave gigantesca, el ave Roc, y también diamantes. Después de muchos avatares, él mismo se ata a un pedazo de carne, de los que come el ave Roc, y consigue salir de allí.
+- **Tercer viaje.** Llega a una isla donde unos monos asaltan el barco y lo hunden, y un gigante se va comiendo a los supervivientes. Consiguen cegar al gigante, quitarle la vista, y de esa manera logra salir de la isla y llegar a su tierra.
+- **Cuarto viaje.** Llegan a una isla de caníbales y se escapa a otro reino que hay cerca. Allí prospera y se casa, pero tienen una costumbre terrible: cuando muere la mujer o el hombre, al que sobrevive lo entierran con él. Después de muchas vicisitudes, sale por una grieta y consigue escapar y volver a su país.
+- **Quinto viaje.** Llegan a la isla del Roc. Sus compañeros de viaje rompen un huevo, y los Roc hunden el barco lanzándoles piedras. De ahí él llega a una isla donde hay un anciano que no puede caminar y que, mediante engaño, se sube a sus hombros y no le deja escapar; si protesta, intenta ahogarle. Finalmente consigue escapar y vuelve a su país.
+- **Sexto viaje.** Naufraga junto a una montaña con una costa llena de riquezas. Está allí solo, perdido, no hay nadie. Ve un río, construye una balsa y consigue meterse por un túnel que atraviesa la montaña, hasta que llega a otro país cuyo rey le da un montón de regalos. Consigue volver a su país, a Bagdad, siempre entrando por Basora.
+- **Séptimo viaje.** Como en el viaje anterior el rey le había dado un montón de regalos, en esta ocasión es Harun al-Rashid, quien gobierna en Bagdad, el que le encarga llevar regalos al rey de la isla. Son 2 meses de travesía. Se queda allí un tiempo y se casa con la hija de un rico comerciante.
+  Una cosa extraña es que en primavera, una vez al año, a los hombres les salen alas y vuelan. Él consigue convencer a uno de ellos para que le lleve y, cuando están volando, nombra a Dios, a Alá, y entonces caen. Así se da cuenta de que es un pueblo no creyente. Hablándolo con su mujer, deciden vender todos sus bienes y regresar a Bagdad.
+
+Y esos son los 7 viajes de Simbad el marino. Una historia simpática, una historia de toda la vida que hay que leer.`,
+    rating: 5,
+    userId: 'gaudiosomarcojuan@gmail.com',
+    createdAt: Timestamp.fromDate(new Date('2026-12-26T12:00:00Z'))
   }
 ];
 

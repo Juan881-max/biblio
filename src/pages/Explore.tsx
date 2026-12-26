@@ -820,6 +820,36 @@ function getRecommendations(lastBook: Book): Recommendation[] {
     ];
   }
 
+  // Anónimo / Las mil y una noches / Simbad el marino & Classic Wonder Voyages
+  if (
+    titleLower.includes('mil y una noches') ||
+    titleLower.includes('simbad')
+  ) {
+    return [
+      {
+        title: 'La Odisea',
+        author: 'Homero',
+        reason: `El gran viaje marítimo de la Antigüedad: comparte con Simbad las islas prodigiosas, los naufragios, los monstruos —incluido el gigante cegado, paralelo directo del cíclope Polifemo— y el deseo constante de regresar a casa.`,
+        coverUrl: '/covers/la-odisea.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'Los viajes de Gulliver',
+        author: 'Jonathan Swift',
+        reason: `Travesías imposibles hacia reinos extraordinarios, gigantes y seres fantásticos narradas con ingenio, humor y una mirada aguda sobre las costumbres humanas.`,
+        coverUrl: '/covers/los-viajes-de-gulliver.jpg',
+        coverQuery: '',
+      },
+      {
+        title: 'Cuentos de la Alhambra',
+        author: 'Washington Irving',
+        reason: `Leyendas orientales y andalusíes de príncipes, tesoros ocultos y prodigios mágicos que respiran el mismo encanto narrativo de Las mil y una noches.`,
+        coverUrl: '/covers/cuentos-de-la-alhambra.jpg',
+        coverQuery: '',
+      },
+    ];
+  }
+
   // Javier Reverte / Dios, el diablo y la aventura / Travel & Adventure Literature
   if (
     authorLower.includes('javier reverte') ||

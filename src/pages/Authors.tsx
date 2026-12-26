@@ -366,6 +366,16 @@ const CUSTOM_AUTHORS: Record<string, Partial<AuthorInfo>> = {
     ],
     birth_date: '1860',
     death_date: '1904',
+  },
+  'Anónimo': {
+    bio: 'Las mil y una noches (en árabe, Kitāb Alf Layla wa-Layla) es una recopilación anónima de cuentos tradicionales de Oriente Medio, reunidos a lo largo de varios siglos por narradores orales, traductores y copistas de tradiciones árabe, persa, india, egipcia y mesopotámica.\n\n📚 Historia y origen\n\n- El núcleo más antiguo se remonta al libro persa Hazār Afsān («Mil leyendas»), traducido y ampliado al árabe en Bagdad durante el apogeo del califato abasí, en la época de Harún al-Rashid (siglos VIII-IX).\n- La estructura de relatos enmarcados gira en torno a Sherezade, quien cautiva al sultán Shahriyar contándole cada noche una historia que deja inconclusa al amanecer para salvar su vida.\n- Entre sus relatos más célebres y universales se encuentran los Siete viajes de Simbad el marino —ciclo de aventuras marítimas originado en las travesías comerciales del océano Índico desde Basora—, Aladino y la lámpara maravillosa y Alí Babá y los cuarenta ladrones.\n- Introducida en Europa a comienzos del siglo XVIII por el orientalista francés Antoine Galland, ejerció una influencia inmensa en la literatura universal, desde Voltaire y Borges hasta la narrativa fantástica contemporánea.\n\n👉 En resumen: Una obra colectiva e inmortal que celebra el poder de la imaginación, el ingenio humano y el arte eterno de contar historias.',
+    top_works: [
+      'Las mil y una noches',
+      'Los siete viajes de Simbad el marino',
+      'Aladino y la lámpara maravillosa',
+      'Alí Babá y los cuarenta ladrones',
+      'Historia de la ciudad de bronce'
+    ],
   }
 };
 
