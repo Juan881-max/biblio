@@ -847,9 +847,17 @@ Por supuesto, todo esto da que pensar, esta la infidelidad y recordemos que esta
     title: 'Las mil y una noches',
     author: 'Anónimo',
     coverUrl: '/covers/las-mil-y-una-noches.png',
-    readDate: '2026-12-26',
-    summary: `Un día de calor, Simbad el cargador, un hombre pobre, se queja de su suerte a la puerta de un palacio. Dentro vive Simbad el marino, que lo invita a pasar y le cuenta, a lo largo de siete días, cómo llegó a ser rico. En sus siete viajes se encuentra con una isla que resulta ser una ballena, el gigantesco ave Roc, un valle de diamantes, gigantes, caníbales y hasta hombres con alas. En todos está a punto de perder la vida, pero su ingenio y la suerte lo devuelven siempre a Bagdad. Una historia simpática, de toda la vida, que hay que leer.`,
-    review: `La historia de Simbad el marino comienza con otro Simbad, Simbad el cargador, que lleva una vida pobre. Toda su existencia consiste en cargar bultos y llevarlos a casa de la gente, cobrando un salario por ello.
+    readDate: '2026-12-27',
+    summary: `Los siete viajes de Simbad el marino
+
+Un día de calor, Simbad el cargador, un hombre pobre, se queja de su suerte a la puerta de un palacio. Dentro vive Simbad el marino, que lo invita a pasar y le cuenta, a lo largo de siete días, cómo llegó a ser rico. En sus siete viajes se encuentra con una isla que resulta ser una ballena, el gigantesco ave Roc, un valle de diamantes, gigantes, caníbales y hasta hombres con alas. En todos está a punto de perder la vida, pero su ingenio y la suerte lo devuelven siempre a Bagdad. Una historia simpática, de toda la vida, que hay que leer.
+
+Alí Babá y los cuarenta ladrones
+
+Alí Babá, un humilde leñador, descubre por casualidad la cueva secreta donde una banda de cuarenta ladrones esconde su tesoro gracias a las palabras mágicas «Ábrete, sésamo» y «Ciérrate, sésamo». Cuando su hermano Kasim, movido por la envidia y la avaricia, intenta apoderarse de más riquezas, olvida la palabra para salir y muere a manos de los bandidos. Gracias a la inteligencia y lealtad de su esclava, Alí Babá logra escapar de los peligros que le tienden los ladrones, en una historia clásica sobre la prudencia, el ingenio y el valor.`,
+    review: `**Los siete viajes de Simbad el marino**
+
+La historia de Simbad el marino comienza con otro Simbad, Simbad el cargador, que lleva una vida pobre. Toda su existencia consiste en cargar bultos y llevarlos a casa de la gente, cobrando un salario por ello.
 
 Un día de calor se sienta en el portal de un palacio, de una casa grande, y se queja en voz alta de lo mala que es su vida en comparación, quizás, con la del dueño de esa casa. Parece ser que le oyen desde dentro, y dentro vive Simbad el marino. Entonces, a lo largo de 7 días, este le cuenta a Simbad el cargador las aventuras que ha tenido y por qué motivo es ahora un personaje rico. Le cuenta sus 7 viajes.
 
@@ -862,10 +870,31 @@ Un día de calor se sienta en el portal de un palacio, de una casa grande, y se 
 - **Séptimo viaje.** Como en el viaje anterior el rey le había dado un montón de regalos, en esta ocasión es Harun al-Rashid, quien gobierna en Bagdad, el que le encarga llevar regalos al rey de la isla. Son 2 meses de travesía. Se queda allí un tiempo y se casa con la hija de un rico comerciante.
   Una cosa extraña es que en primavera, una vez al año, a los hombres les salen alas y vuelan. Él consigue convencer a uno de ellos para que le lleve y, cuando están volando, nombra a Dios, a Alá, y entonces caen. Así se da cuenta de que es un pueblo no creyente. Hablándolo con su mujer, deciden vender todos sus bienes y regresar a Bagdad.
 
-Y esos son los 7 viajes de Simbad el marino. Una historia simpática, una historia de toda la vida que hay que leer.`,
+Y esos son los 7 viajes de Simbad el marino. Una historia simpática, una historia de toda la vida que hay que leer.
+
+**Alí Babá y los cuarenta ladrones**
+
+Leo *Alí Babá y los 40 ladrones* el último domingo del año, el día 27 de diciembre. Aunque ya lo había leído, siempre me parece una historia realmente interesante. Recuerdo que cuando lo leí, de niño o de joven, te despertaba la imaginación y te situaba allí. Es una historia que se adapta perfectamente a la imaginación infantil o juvenil y que aporta algunas enseñanzas.
+
+La historia es esta. Son dos hermanos, Alí Babá y Kasim. Uno es más pobre y el otro está un poquito mejor situado. Alí Babá, que es el más pobre, tiene varios asnos con los que recoge leña para luego venderla, y lleva una vida modesta.
+
+Un día, cuando está cogiendo leña, ve cómo una gran cuadrilla de hombres a caballo dice unas palabras y la montaña se abre. Las palabras eran «Ábrete, sésamo», y para salir dijeron «Ciérrate, sésamo». Cuando se fueron, él entró y descubrió un gran tesoro.
+
+Feliz y contento, se fue para su casa y lo compartió con su mujer. Pero su hermano y su cuñada descubrieron que tenía oro, se volvieron muy envidiosos y le hicieron contar el secreto de dónde estaba. Eso le cuesta la vida al hermano, porque es capaz de entrar en la cueva, pero olvida la palabra para salir, y lo matan.
+
+Alí Babá va a recogerlo y, claro, los ladrones se extrañan de que no esté el cuerpo del que habían matado. Descubren dónde vive Alí Babá y allí, en una escena también interesante, se ocultan en grandes tinajas, dispuestos a matarlo por haber descubierto su secreto. Pero su criada, su esclava más inteligente, le salva constantemente de esos peligros. Mata a todos los bandidos excepto al jefe, que escapa. El jefe también muere más adelante.
+
+Esta historia nos habla un poco de:
+
+- Lo mala que es la envidia.
+- Lo mala que es la avaricia.
+- Lo correcto que es obrar prudentemente.
+- La sabiduría de una esclava que, aun siendo esclava, tiene una mente clara y un gran cariño por sus amos o señores.
+
+En esencia, me parece una historia muy bonita que, a través de los años, no ha perdido ese encanto maravilloso que tiene.`,
     rating: 5,
     userId: 'gaudiosomarcojuan@gmail.com',
-    createdAt: Timestamp.fromDate(new Date('2026-12-26T12:00:00Z'))
+    createdAt: Timestamp.fromDate(new Date('2026-12-27T12:00:00Z'))
   }
 ];
 
@@ -928,6 +957,18 @@ Terrorifico guion del cual salio una miniserie para television, Stephen King en 
           if (seededNoches) {
             summary = seededNoches.summary;
             review = seededNoches.review;
+          }
+        }
+
+        // If Las mil y una noches, enforce latest multi-story summary, review and readDate
+        if (title.toLowerCase().includes('mil y una noches')) {
+          const seededMil = SEEDED_BOOKS.find(
+            (b) => b.id === 'las-mil-y-una-noches-anonimo'
+          );
+          if (seededMil) {
+            summary = seededMil.summary;
+            review = seededMil.review;
+            readDate = seededMil.readDate;
           }
         }
 

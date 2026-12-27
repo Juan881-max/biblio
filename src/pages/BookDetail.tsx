@@ -101,13 +101,20 @@ function extractStoryTitles(book: Book): string[] {
 }
 
 function renderInlineBold(text: string): React.ReactNode {
-  const parts = text.split(/(\*\*[^*]+\*\*)/g);
+  const parts = text.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g);
   return parts.map((part, i) => {
     if (part.startsWith('**') && part.endsWith('**') && part.length > 4) {
       return (
         <strong key={i} className="font-bold not-italic text-library-dark">
           {part.slice(2, -2)}
         </strong>
+      );
+    }
+    if (part.startsWith('*') && part.endsWith('*') && part.length > 2) {
+      return (
+        <em key={i} className="not-italic font-medium text-library-dark">
+          {part.slice(1, -1)}
+        </em>
       );
     }
     return part;
