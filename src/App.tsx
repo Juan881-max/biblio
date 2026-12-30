@@ -895,6 +895,35 @@ En esencia, me parece una historia muy bonita que, a través de los años, no ha
     rating: 5,
     userId: 'gaudiosomarcojuan@gmail.com',
     createdAt: Timestamp.fromDate(new Date('2026-12-27T12:00:00Z'))
+  },
+  {
+    id: 'el-caso-de-los-anonimos-agatha-christie',
+    title: 'El caso de los anónimos',
+    author: 'Agatha Christie',
+    coverUrl: '/covers/el-caso-de-los-anonimos.png',
+    readDate: '2026-12-29',
+    summary: `Jerry Burton y su hermana Joanna se trasladan a Lymstock, un tranquilo pueblo inglés, para que Jerry se recupere de un accidente. Sin embargo, la tranquilidad desaparece cuando los vecinos comienzan a recibir misteriosas cartas anónimas llenas de acusaciones malintencionadas. La desconfianza y los rumores se extienden hasta que una muerte convierte el escándalo en una investigación criminal. La astuta Miss Marple interviene para descubrir quién se esconde detrás de las cartas. Una novela de misterio, secretos y suspense que demuestra que las apariencias pueden ser engañosas.`,
+    review: `Esto es un pueblo pequeño, como en muchas de las novelas de Agatha Christie, en el que todo parece muy tranquilo y toda la gente parece muy pacífica. Parece todo un remanso de paz, hasta que misteriosamente empiezan a llegar anónimos a muchas personas del pueblo. Eso crea un grave problema, porque uno de los anónimos, que envían a una señora, parece ser que le causa un gran trauma y ella se suicida.
+
+La verdad es que por el momento está muy interesante. Traslada muy bien a esa Inglaterra rural, a cómo eran tanto las señoras como los señores en aquel tiempo. Hablamos quizás del periodo de entreguerras. Después de haber visto algunas películas, uno se hace a la idea de las calles adoquinadas, de esos coches de época, de esas señoras con esos trajes tan diferentes, tan espectaculares.
+
+Y detrás de todo esto se ve la condición humana, que a través del tiempo no cambia: las envidias, la lucidez, la inteligencia, a veces ese punto de locura.
+
+La resolución del libro es interesante, y predecible hasta cierto punto. Se sospecha en todo momento de una mujer, pero al final el asesino no es una mujer, sino un hombre, y el más cercano a la víctima. Detrás de todo eso hay otra mujer, como es habitual. Y la resolución del caso la hace la señorita Marple, esta detective tan famosa.
+
+Hay algunos personajes curiosos:
+
+- **Los dos hermanos Burton.** Yo diría que son los dos principales protagonistas de la novela: jóvenes, inteligentes, venidos de la ciudad.
+- **Megan.** Es una protagonista secundaria, una joven a la que su padrastro no hace mucho caso y que se siente desplazada. Un personaje interesante, con una mentalidad de niña en el cuerpo de una joven de 20 años. En este aspecto, el final de la novela es bonito: el protagonista principal se casa con ella.
+
+Resulta interesante todo este tema de los anónimos, tan tocado en otras novelas. Aquí Agatha Christie lo hace muy bien: lo complica un poquito, pero resulta una trama interesante.
+
+Ciertamente es un libro de entretenimiento; no se puede esperar alta literatura aquí. Pero sí es un libro para pasar un buen rato y para ver cómo la naturaleza humana no cambia a través del tiempo, y cómo a veces se buscan soluciones desesperadas a los problemas, o a lo que se cree que son problemas.
+
+En fin, es un libro que me ha gustado.`,
+    rating: 3,
+    userId: 'gaudiosomarcojuan@gmail.com',
+    createdAt: Timestamp.fromDate(new Date('2026-12-29T12:00:00Z'))
   }
 ];
 
